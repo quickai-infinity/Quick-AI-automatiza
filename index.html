@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>quickAI.io | Motores de Automatización e IA Industrial</title>
-    <meta name="description" content="Implementamos infraestructura de IA avanzada en LATAM, Europa, USA y África. Agentes de voz e ingeniería omnicanal para Real Estate, Clínicas y Pymes.">
+    <title>quickAI.io | Consultoría AI Local — Servidores e Infraestructura Híbrida</title>
+    <meta name="description" content="Consultoría AI Local: instalamos servidores físicos en tu negocio para ejecutar agentes de IA y tareas de producción, sincronizados en tiempo real con tu base de datos en la nube. Clínicas, despachos legales, spas y consultorías.">
     <meta name="theme-color" content="#020202">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -19,93 +19,214 @@
                     fontFamily: { sans: ['Inter', 'sans-serif'] },
                     colors: {
                         brand: {
-                            dark: '#020202', 
-                            card: '#080809', 
+                            dark: '#020202',
+                            card: '#080809',
                             cardHover: '#0b0b0d',
-                            border: 'rgba(255, 255, 255, 0.01)',
-                            borderHover: 'rgba(0, 255, 159, 0.05)',
-                            accent: '#00ff9f', 
-                            accentTranslucent: 'rgba(0, 255, 159, 0.1)',
-                            accentBlue: '#3b82f6' 
+                            border: 'rgba(255, 255, 255, 0.07)',
+                            borderHover: 'rgba(0, 255, 159, 0.25)',
+                            accent: '#00ff9f',
+                            accentTranslucent: 'rgba(0, 255, 159, 0.12)',
+                            accentBlue: '#3b82f6'
                         }
                     },
                     backgroundImage: {
-                        'gradient-text': 'linear-gradient(to right, #3b82f6, #00ff9f, #3b82f6)',
-                        'glow-accent': 'radial-gradient(circle at 50% 0%, rgba(0, 255, 159, 0.05), transparent 60%)',
+                        'glow-accent': 'radial-gradient(circle at 50% 0%, rgba(0, 255, 159, 0.07), transparent 58%)',
                     }
                 }
             }
         }
     </script>
-    
+
     <style>
-        html, body { background-color: #020202; color: #e4e4e7; overflow-x: hidden !important; max-width: 100vw; position: relative; }
-        .circuit-bg { position: fixed; inset: 0; opacity: 0.01; pointer-events: none; z-index: 1; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M96 95h4v1h-4v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4h-9v4h-1v-4H0v-1h15v-9H0v-1h15V0h1v15h9V0h1v15h1v84h9v-9h-9v-1h9V0h1v96h9v-9h-9v-1h9V0h1v96h9V0h1v97h-1v1h-9v4h-1v-4H16v4h-1v-4H0v-1h15v-9H0v-1h15V0h1v15h9V0h1v15h1v84h9v-9h-9v-1h9V0h1v96h9v-9h-9v-1h9V0h1v96h9V0h1v97h-1v1h-9v4h-1v-4H16v4h-1v-4H0z'/%3E%3C/g%3E%3C/svg%3E"); }
-        .glass-nav { background: rgba(2, 2, 2, 0.85); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255, 255, 255, 0.04); }
-        .service-card { background: #080809; border: 1px solid var(--brand-border); transition: all 0.5s; position: relative; overflow: hidden; }
-        .service-card:hover { transform: translateY(-5px); border-color: rgba(0, 255, 159, 0.15); box-shadow: 0 20px 40px -15px rgba(0, 255, 159, 0.1); }
-        .service-card * { position: relative; z-index: 10; }
-        .dot-pattern { position: absolute !important; inset: 0; opacity: 0.15; pointer-events: none; z-index: 1 !important; background-image: radial-gradient(rgba(0, 255, 159, 0.4) 1px, transparent 1px); background-size: 10px 10px; mask-image: radial-gradient(ellipse at center, black 15%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at center, black 15%, transparent 75%); }
-        .light-sweep { position: absolute !important; top: 0; left: -150%; width: 100%; height: 100%; z-index: 2 !important; background: linear-gradient(90deg, transparent, rgba(0, 255, 159, 0.15), transparent); transform: skewX(-20deg); transition: none; pointer-events: none; }
+        :root {
+            --brand-border: rgba(255, 255, 255, 0.07);
+        }
+        html, body {
+            background-color: #020202;
+            color: #e4e4e7;
+            overflow-x: hidden !important;
+            max-width: 100vw;
+            position: relative;
+        }
+        .circuit-bg {
+            position: fixed;
+            inset: 0;
+            opacity: 0.025;
+            pointer-events: none;
+            z-index: 1;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: radial-gradient(ellipse at center, black 20%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 80%);
+        }
+        .glass-nav {
+            background: rgba(2, 2, 2, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-panel {
+            background: rgba(8, 8, 9, 0.65);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        .service-card {
+            background: #080809;
+            border: 1px solid var(--brand-border);
+            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0, 255, 159, 0.25);
+            box-shadow: 0 20px 45px -15px rgba(0, 255, 159, 0.12);
+        }
+        .service-card > .card-inner { position: relative; z-index: 10; }
+        .dot-pattern {
+            position: absolute !important;
+            inset: 0;
+            opacity: 0.14;
+            pointer-events: none;
+            z-index: 1 !important;
+            background-image: radial-gradient(rgba(0, 255, 159, 0.45) 1px, transparent 1px);
+            background-size: 12px 12px;
+            mask-image: radial-gradient(ellipse at center, black 15%, transparent 75%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 15%, transparent 75%);
+        }
+        .light-sweep {
+            position: absolute !important;
+            top: 0;
+            left: -150%;
+            width: 100%;
+            height: 100%;
+            z-index: 2 !important;
+            background: linear-gradient(90deg, transparent, rgba(0, 255, 159, 0.12), transparent);
+            transform: skewX(-20deg);
+            transition: none;
+            pointer-events: none;
+        }
         .service-card:hover .light-sweep { left: 150%; transition: left 0.8s ease-in-out; }
-        @keyframes orbit { from { transform: rotate(0deg) scale(1.1) translateX(10px); } to { transform: rotate(360deg) scale(1.1) translateX(10px); } }
-        @keyframes orbit-reverse { from { transform: rotate(360deg) scale(0.8) translateX(-15px); } to { transform: rotate(0deg) scale(0.8) translateX(-15px); } }
-        @keyframes orbit-slow { from { transform: rotate(0deg) scale(1.3) translateX(20px); } to { transform: rotate(360deg) scale(1.3) translateX(20px); } }
-        .orbit-1 { animation: orbit 15s linear infinite; }
-        .orbit-2 { animation: orbit-reverse 20s linear infinite; }
-        .orbit-3 { animation: orbit-slow 30s linear infinite; }
-        .glass-panel { background: rgba(8, 8, 9, 0.5); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+
+        /* HUD de procesos locales */
+        .accent-glow-text {
+            color: #00ff9f;
+            text-shadow: 0 0 28px rgba(0, 255, 159, 0.35);
+        }
+        .pipeline-track {
+            position: relative;
+            overflow: hidden;
+        }
+        .pipeline-pulse-green {
+            position: absolute;
+            top: 0;
+            left: -40%;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, #00ff9f, transparent);
+            animation: flowPulseRight 2.4s ease-in-out infinite;
+        }
+        .pipeline-pulse-blue {
+            position: absolute;
+            top: 0;
+            left: -40%;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, #3b82f6, transparent);
+            animation: flowPulseRight 2.4s ease-in-out infinite;
+            animation-delay: 1.2s;
+        }
+        @keyframes flowPulseRight {
+            0% { left: -45%; opacity: 0.2; }
+            50% { opacity: 1; }
+            100% { left: 105%; opacity: 0.2; }
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .float-slow { animation: floatSlow 5s ease-in-out infinite; }
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .spin-slow { animation: spinSlow 24s linear infinite; }
+
+        /* Sliders */
+        .qai-slider-track {
+            display: flex;
+            transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform;
+            height: 100%;
+        }
+        .qai-slide {
+            min-width: 100%;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+        }
+        .qai-slider-dot {
+            height: 3px;
+            flex: 1;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.16);
+            cursor: pointer;
+            transition: background-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .qai-slider-dot.active-emerald {
+            background: #00ff9f;
+            box-shadow: 0 0 10px rgba(0, 255, 159, 0.6);
+        }
+        .qai-slider-dot.active-blue {
+            background: #3b82f6;
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.6);
+        }
+
+        /* Estados scroll y animaciones */
         body.is-scrolling .fade-on-scroll { opacity: 0 !important; pointer-events: none; }
-        .text-snake-skin { background: linear-gradient(270deg, #3b82f6, #00ff9f, #3b82f6, #00ff9f); background-size: 300% 300%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; animation: snakeSkin 6s ease-in-out infinite; }
-        @keyframes snakeSkin { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
-        .fade-in-delayed { opacity: 0; transform: translateY(20px); animation: fadeInReveal 2s ease-out forwards 1s; }
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(18px);
+            animation: fadeInReveal 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.15s;
+        }
         @keyframes fadeInReveal { to { opacity: 1; transform: translateY(0); } }
-        @keyframes heartbeat-smooth { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); transform: scale(1); } 30% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); transform: scale(1.05); } 50% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); transform: scale(1); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); transform: scale(1); } }
-        /* Estilo del contenedor */
-.social-icons-ios {
-  display: flex;
-  gap: 16px;
-  justify-content: center;
-  align-items: center;
-  padding: 20px 0;
-}
+        @keyframes heartbeat-smooth {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); transform: scale(1); }
+            30% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); transform: scale(1.05); }
+            50% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); transform: scale(1); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); transform: scale(1); }
+        }
 
-/* Estilo base de los botones tipo iOS */
-.ios-icon {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 50px; /* Tamaño del botón */
-  height: 50px;
-  border-radius: 12px; /* Curva suave tipo iPhone */
-  color: white; /* Color del icono SVG */
-  text-decoration: none;
-  transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
+        /* Iconos sociales iOS */
+        .social-icons-ios {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 0 36px;
+        }
+        .ios-icon {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+        }
+        .ios-icon:hover, .ios-icon:active { transform: scale(0.95); }
+        .ios-icon svg { width: 28px; height: 28px; }
+        .instagram-icon { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+        .tiktok-icon { background: #0d0d0f; border: 1px solid rgba(255,255,255,0.1); }
 
-/* Efecto al pasar el ratón o tocar en móvil */
-.ios-icon:hover, .ios-icon:active {
-  transform: scale(0.95); /* Efecto de "hundimiento" al presionar iOS */
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
-}
-
-/* Tamaño del SVG interno */
-.ios-icon svg {
-  width: 28px;
-  height: 28px;
-}
-
-/* Colores específicos de las marcas (Diseño moderno/plano) */
-.instagram-icon {
-  /* Gradiente oficial de Instagram */
-  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-}
-
-.tiktok-icon {
-  background: #000000; /* Fondo negro de TikTok */
-}
-    
+        @media (prefers-reduced-motion: reduce) {
+            .pipeline-pulse-green, .pipeline-pulse-blue, .float-slow, .spin-slow { animation: none !important; }
+        }
     </style>
 </head>
 <body class="antialiased relative font-sans">
@@ -113,31 +234,64 @@
     <div class="circuit-bg"></div>
     <div class="fixed inset-0 bg-glow-accent pointer-events-none z-0"></div>
 
-    <div class="hidden lg:flex fixed top-28 left-6 w-[260px] items-start gap-3 group fade-on-scroll z-40 glass-panel p-4 rounded-xl hover:bg-brand-card/80 transition-all duration-300">
-        <div class="flex flex-col items-center mt-1"><div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div><div class="w-[1px] h-16 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div></div>
-        <div><h4 class="text-xs font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Adaptación Algorítmica</h4><p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">No forzamos tu operativa. Diseñamos el modelo IA exacto para tu flujo manual existente.</p></div>
-    </div>
-    <div class="hidden lg:flex fixed top-28 right-6 w-[260px] items-start gap-3 group fade-on-scroll z-40 glass-panel p-4 rounded-xl hover:bg-brand-card/80 transition-all duration-300">
-        <div class="flex flex-col items-center mt-1"><div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div><div class="w-[1px] h-12 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div></div>
-        <div><h4 class="text-xs font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Integración Total</h4><p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Conectamos tu CRM, base de datos y canales de comunicación sin fricción.</p></div>
-    </div>
-    <div class="hidden lg:flex fixed bottom-12 left-6 w-[260px] items-start gap-3 group fade-on-scroll z-40 glass-panel p-4 rounded-xl hover:bg-brand-card/80 transition-all duration-300">
-        <div class="flex flex-col items-center mt-1"><div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div><div class="w-[1px] h-16 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div></div>
-        <div><h4 class="text-xs font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Soporte Omnipresente</h4><p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Nuestra ingeniería opera 24/7. Si un agente detecta anomalía, nuestro equipo interviene.</p></div>
-    </div>
-    <div class="hidden lg:flex fixed bottom-12 right-6 w-[260px] items-start gap-3 group fade-on-scroll z-40 glass-panel p-4 rounded-xl hover:bg-brand-card/80 transition-all duration-300">
-        <div class="flex flex-col items-center mt-1"><div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div><div class="w-[1px] h-16 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div></div>
-        <div><h4 class="text-xs font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Desarrollo Exclusivo</h4><p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Si tu proceso es único, construimos el flujo de datos y el agente específico para automatizarlo.</p></div>
+    <!-- Tarjetas flotantes laterales (solo pantallas xl+ para no solapar el Hero) -->
+    <div class="hidden xl:flex fixed top-28 left-6 w-[250px] items-start gap-3 group fade-on-scroll z-30 glass-panel border border-white/5 p-4 rounded-xl hover:border-brand-accent/25 transition-all duration-300">
+        <div class="flex flex-col items-center mt-1">
+            <div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div>
+            <div class="w-[1px] h-14 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div>
+        </div>
+        <div>
+            <h4 class="text-[11px] font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Hardware Local</h4>
+            <p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Servidores físicos instalados en tu oficina para ejecutar IA en producción sin cuotas ocultas por token.</p>
+        </div>
     </div>
 
+    <div class="hidden xl:flex fixed top-28 right-6 w-[250px] items-start gap-3 group fade-on-scroll z-30 glass-panel border border-white/5 p-4 rounded-xl hover:border-brand-accentBlue/30 transition-all duration-300">
+        <div class="flex flex-col items-center mt-1">
+            <div class="w-1.5 h-1.5 rounded-full bg-brand-accentBlue shadow-[0_0_8px_#3b82f6] group-hover:scale-150 transition-transform"></div>
+            <div class="w-[1px] h-14 bg-gradient-to-b from-brand-accentBlue to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div>
+        </div>
+        <div>
+            <h4 class="text-[11px] font-black text-brand-accentBlue uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Base de Datos Nube</h4>
+            <p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Sincronización cifrada en tiempo real con tu CRM, agendas y canales sin exponer expedientes sensibles.</p>
+        </div>
+    </div>
+
+    <div class="hidden xl:flex fixed bottom-24 left-6 w-[250px] items-start gap-3 group fade-on-scroll z-30 glass-panel border border-white/5 p-4 rounded-xl hover:border-brand-accent/25 transition-all duration-300">
+        <div class="flex flex-col items-center mt-1">
+            <div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div>
+            <div class="w-[1px] h-14 bg-gradient-to-b from-brand-accent to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div>
+        </div>
+        <div>
+            <h4 class="text-[11px] font-black text-brand-accent uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Operación Sin Caídas</h4>
+            <p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Tus agentes locales ejecutan tareas críticas 24/7 incluso ante fallos de APIs o servicios externos.</p>
+        </div>
+    </div>
+
+    <div class="hidden xl:flex fixed bottom-24 right-6 w-[250px] items-start gap-3 group fade-on-scroll z-30 glass-panel border border-white/5 p-4 rounded-xl hover:border-brand-accentBlue/30 transition-all duration-300">
+        <div class="flex flex-col items-center mt-1">
+            <div class="w-1.5 h-1.5 rounded-full bg-brand-accentBlue shadow-[0_0_8px_#3b82f6] group-hover:scale-150 transition-transform"></div>
+            <div class="w-[1px] h-14 bg-gradient-to-b from-brand-accentBlue to-transparent opacity-50 group-hover:opacity-100 transition-opacity"></div>
+        </div>
+        <div>
+            <h4 class="text-[11px] font-black text-brand-accentBlue uppercase tracking-widest mb-1 group-hover:text-white transition-colors">Desarrollo a Medida</h4>
+            <p class="text-[10px] text-zinc-400 font-light leading-relaxed m-0">Adaptamos servidor y agentes al flujo exacto de clínicas, despachos legales, spas y consultorías.</p>
+        </div>
+    </div>
+
+    <!-- Navegación -->
     <nav class="glass-nav fixed w-full top-0 z-50 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
             <a href="index.html" class="flex items-center relative z-10 group">
                 <img src="logo-sin-fondo.png" alt="quickAI.io Logo" class="h-10 w-auto mr-2 transition-transform group-hover:scale-105" onerror="this.style.display='none'">
-                <span class="font-bold text-xl tracking-tighter text-white">quickAI<span class="text-brand-accentTranslucent group-hover:text-brand-accent transition-colors">.io</span></span>
+                <span class="font-bold text-xl tracking-tighter text-white">quickAI<span class="text-brand-accent/70 group-hover:text-brand-accent transition-colors">.io</span></span>
             </a>
+
+            <!-- Menú móvil -->
             <div id="mobile-menu" class="hidden md:hidden bg-[#020202] border-b border-white/10 px-6 py-8 space-y-6 absolute w-full left-0 top-20 z-40">
-                <a href="index.html" class="block text-sm font-bold text-zinc-400 uppercase tracking-widest">Inicio</a>
+                <a href="index.html" class="block text-sm font-bold text-zinc-300 uppercase tracking-widest">Inicio</a>
+                <a href="#arquitectura" class="block text-sm font-bold text-brand-accent uppercase tracking-widest">Cómo Funciona (AI Local)</a>
+                <a href="#demo-video" class="block text-sm font-bold text-zinc-400 uppercase tracking-widest">Video Explicativo</a>
                 <div class="pt-4 border-t border-white/5 space-y-4">
                     <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-[0.2em]">Industrias</p>
                     <a href="clinicas.html" class="block text-sm text-zinc-400">Clínicas</a>
@@ -151,16 +305,22 @@
                 </div>
                 <div class="pt-4 border-t border-white/5 space-y-4">
                     <p class="text-[10px] text-zinc-600 font-bold uppercase tracking-[0.2em]">A Medida</p>
-                    <a href="index.html#soluciones" class="block text-sm text-brand-accent font-bold flex justify-between items-center">Personalizado<svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
+                    <a href="#soluciones" class="block text-sm text-brand-accent font-bold flex justify-between items-center">Personalizado<svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
                 </div>
-                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="block pt-4 text-[12px] font-bold text-zinc-400 uppercase tracking-widest border-t border-white/5">Contacto</a>
-                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="block text-brand-accent font-bold text-xs uppercase tracking-widest w-full py-2">Agendar Demo ></a>
+                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="block pt-4 text-[12px] font-bold text-zinc-400 uppercase tracking-widest border-t border-white/5">Contacto</a>
+                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="block text-brand-accent font-bold text-xs uppercase tracking-widest w-full py-2">Agendar Auditoría &gt;</a>
             </div>
-            <div class="hidden md:flex gap-10 text-[11px] font-bold text-zinc-500 uppercase tracking-widest items-center">
+
+            <!-- Menú desktop -->
+            <div class="hidden md:flex gap-8 text-[11px] font-bold text-zinc-400 uppercase tracking-widest items-center">
+                <a href="#arquitectura" class="hover:text-brand-accent transition-colors">AI Local</a>
+                <a href="#demo-video" class="hover:text-brand-accent transition-colors">Demo 38s</a>
                 <div class="relative group h-full py-8">
-                    <button class="flex items-center gap-1 hover:text-brand-accent transition-colors focus:outline-none">Soluciones<svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
-                    <div class="absolute top-16 left-0 w-64 bg-brand-card border border-brand-border rounded-md shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col py-2 z-50">
-                        <div class="px-4 py-2 text-[9px] text-zinc-600 font-black tracking-widest border-b border-white/5">INDUSTRIAS</div>
+                    <button class="flex items-center gap-1 hover:text-brand-accent transition-colors focus:outline-none">Soluciones
+                        <svg class="w-3 h-3 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                    </button>
+                    <div class="absolute top-16 left-0 w-64 bg-brand-card border border-white/10 rounded-md shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 flex flex-col py-2 z-50">
+                        <div class="px-4 py-2 text-[9px] text-zinc-500 font-black tracking-widest border-b border-white/5">INDUSTRIAS</div>
                         <a href="clinicas.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors">Clínicas</a>
                         <a href="consultorios.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors">Consultorios</a>
                         <a href="real-estate.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors">Real Estate</a>
@@ -169,105 +329,560 @@
                         <a href="influencers.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors">Influencers</a>
                         <a href="managers.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors border-b border-white/5">Managers</a>
                         <a href="motores-conversion.html" class="px-5 py-2.5 hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors border-b border-white/5">Motores de Conversión</a>
-                        <div class="px-4 py-2 mt-1 text-[9px] text-zinc-600 font-black tracking-widest">A MEDIDA</div>
+                        <div class="px-4 py-2 mt-1 text-[9px] text-zinc-500 font-black tracking-widest">A MEDIDA</div>
                         <a href="#soluciones" class="px-5 py-2.5 hover:bg-[#111] text-brand-accent transition-colors font-bold flex justify-between items-center">Personalizado<svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
                     </div>
                 </div>
-                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors">Contacto</a>
+                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="hover:text-brand-accent transition-colors">Contacto</a>
             </div>
+
             <div class="flex gap-4 items-center">
-                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="hidden md:flex items-center gap-2 group opacity-80 hover:opacity-100 transition-opacity">
+                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="hidden md:flex items-center gap-2 group opacity-90 hover:opacity-100 transition-opacity">
                     <div class="w-1.5 h-1.5 rounded-full bg-brand-accent shadow-[0_0_8px_#00ff9f] group-hover:scale-150 transition-transform"></div>
                     <div class="h-[1px] w-8 bg-brand-accent"></div>
-                    <span class="text-brand-accent font-bold text-[10px] uppercase tracking-widest">Agendar Demo</span>
+                    <span class="text-brand-accent font-bold text-[10px] uppercase tracking-widest">Agendar Auditoría</span>
                 </a>
-                <button id="mobile-menu-btn" class="md:hidden text-zinc-400 hover:text-brand-accent focus:outline-none p-2 ml-2 relative z-50"><svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg></button>
+                <button id="mobile-menu-btn" class="md:hidden text-zinc-400 hover:text-brand-accent focus:outline-none p-2 ml-2 relative z-50" aria-label="Abrir menú">
+                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+                </button>
             </div>
         </div>
     </nav>
 
     <main class="relative z-10">
-        <section class="relative w-full h-screen flex flex-col items-center justify-center overflow-visible bg-brand-dark">
-            <canvas id="neural-network" class="absolute inset-0 z-0"></canvas>
-            <div class="relative z-10 text-center px-6 max-w-4xl mx-auto fade-in-delayed pointer-events-auto mt-10">
-                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-sm bg-[#080809]/80 backdrop-blur-sm mb-6 shadow-lg border border-white/5 mx-auto">
+
+        <!-- ════════════════════════════════════════════ -->
+        <!-- 1. HERO — CONSULTORÍA AI LOCAL + HUD VISUAL  -->
+        <!-- ════════════════════════════════════════════ -->
+        <section class="relative z-20 w-full min-h-screen flex flex-col items-center justify-center overflow-visible bg-brand-dark pt-28 pb-16">
+            <canvas id="neural-network" class="absolute inset-0 z-0 opacity-60 pointer-events-none"></canvas>
+
+            <div class="relative z-10 text-center px-6 max-w-4xl mx-auto fade-in-up">
+                <!-- Badge de posicionamiento -->
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-[#080809]/90 backdrop-blur-md mb-7 shadow-lg border border-white/10 mx-auto">
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-accent animate-pulse shadow-[0_0_8px_#00ff9f]"></span>
-                    <span class="text-[10px] uppercase tracking-widest text-zinc-400 font-bold">Ingeniería Operativa B2B/B2C</span>
+                    <span class="text-[10px] uppercase tracking-[0.2em] text-zinc-300 font-bold">Consultoría AI Local <span class="text-zinc-600 mx-1">•</span> Arquitectura Híbrida</span>
                 </div>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter mb-6 text-snake-skin drop-shadow-lg leading-tight">Motores de IA Autónomos</h1>
-                <p class="text-zinc-400 text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-12">Infraestructura inteligente que evoluciona y se conecta con tu ecosistema operativo.</p>
-                <div class="flex flex-col sm:flex-row gap-10 justify-center items-center relative z-50">
-                    <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="group flex items-center h-12 cursor-pointer w-full sm:w-auto">
-                        <div class="flex flex-col items-center justify-start h-full mr-4"><div class="w-2.5 h-2.5 rounded-full bg-brand-accent shadow-[0_0_10px_#00ff9f] group-hover:scale-150 transition-transform"></div><div class="w-[2px] h-full bg-brand-accent shadow-[0_0_10px_#00ff9f]"></div></div>
-                        <div class="flex flex-col justify-end w-48 text-left border-b-2 border-brand-accent shadow-[0_4px_10px_rgba(0,255,159,0.1)] pb-2"><span class="text-brand-accent font-bold uppercase tracking-widest text-xs group-hover:text-white transition-colors">Auditoría Gratuita</span></div>
+
+                <!-- Titular neuromarketing: sólido, sin gradiente distrayente -->
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tighter mb-6 text-white leading-[1.03]">
+                    Tu propia IA.<br class="hidden sm:inline"> En tu servidor.
+                    <span class="block mt-2 accent-glow-text">Conectada a la Nube.</span>
+                </h1>
+
+                <p class="text-zinc-400 text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-2xl mx-auto mb-10">
+                    Instalamos infraestructura física en tu negocio para ejecutar agentes de IA y tareas de producción sin depender de terceros, sincronizada en tiempo real con tu base de datos en la nube.
+                </p>
+
+                <!-- HUD animado de procesos locales (reemplaza el protagonismo del efecto snake-skin) -->
+                <div class="glass-panel border border-white/10 rounded-2xl px-4 py-4 sm:px-6 sm:py-5 max-w-2xl mx-auto mb-12 shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
+                    <div class="flex items-center justify-between gap-2 sm:gap-4">
+                        <!-- Nodo 1: Servidor Local -->
+                        <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left shrink-0">
+                            <div class="w-10 h-10 rounded-xl bg-brand-accent/10 border border-brand-accent/30 flex items-center justify-center shadow-[0_0_18px_rgba(0,255,159,0.15)]">
+                                <svg class="w-5 h-5 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-bold text-white leading-tight">Servidor Local</div>
+                                <div class="text-[9px] uppercase tracking-wider text-brand-accent/80 font-semibold hidden sm:block">En tu oficina</div>
+                            </div>
+                        </div>
+
+                        <!-- Conector 1 -->
+                        <div class="flex-1 h-[2px] bg-white/10 rounded-full pipeline-track mx-1">
+                            <div class="pipeline-pulse-green"></div>
+                        </div>
+
+                        <!-- Nodo 2: Agentes IA -->
+                        <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left shrink-0">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-accent/10 to-brand-accentBlue/10 border border-white/15 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-bold text-white leading-tight">Agentes 24/7</div>
+                                <div class="text-[9px] uppercase tracking-wider text-zinc-400 font-semibold hidden sm:block">Producción</div>
+                            </div>
+                        </div>
+
+                        <!-- Conector 2 -->
+                        <div class="flex-1 h-[2px] bg-white/10 rounded-full pipeline-track mx-1">
+                            <div class="pipeline-pulse-blue"></div>
+                        </div>
+
+                        <!-- Nodo 3: Base de Datos en la Nube -->
+                        <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 text-center sm:text-left shrink-0">
+                            <div class="w-10 h-10 rounded-xl bg-brand-accentBlue/10 border border-brand-accentBlue/35 flex items-center justify-center shadow-[0_0_18px_rgba(59,130,246,0.2)]">
+                                <svg class="w-5 h-5 text-brand-accentBlue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-[11px] font-bold text-white leading-tight">Nube Cifrada</div>
+                                <div class="text-[9px] uppercase tracking-wider text-brand-accentBlue/90 font-semibold hidden sm:block">CRM y Datos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row gap-8 sm:gap-10 justify-center items-center relative z-40">
+                    <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="group flex items-center h-12 cursor-pointer w-full sm:w-auto justify-center">
+                        <div class="flex flex-col items-center justify-start h-full mr-4">
+                            <div class="w-2.5 h-2.5 rounded-full bg-brand-accent shadow-[0_0_10px_#00ff9f] group-hover:scale-150 transition-transform"></div>
+                            <div class="w-[2px] h-full bg-brand-accent shadow-[0_0_10px_#00ff9f]"></div>
+                        </div>
+                        <div class="flex flex-col justify-end w-52 text-left border-b-2 border-brand-accent shadow-[0_4px_12px_rgba(0,255,159,0.12)] pb-2">
+                            <span class="text-brand-accent font-bold uppercase tracking-widest text-xs group-hover:text-white transition-colors">Auditoría Gratuita</span>
+                        </div>
                     </a>
-                    <div class="relative w-full sm:w-auto opacity-50 hover:opacity-100 transition-opacity">
-                        <div class="flex items-center h-12 text-right cursor-pointer" id="hero-soluciones-btn">
-                            <div class="flex flex-col justify-end w-48 border-b-2 border-zinc-400 hover:border-brand-accent transition-colors pb-2"><span class="text-white font-bold uppercase tracking-widest text-xs hover:text-brand-accent transition-colors flex justify-end items-center gap-1">Ver Soluciones<svg class="w-3 h-3 transition-transform" id="hero-soluciones-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></span></div>
-                            <div class="flex flex-col items-center justify-end h-full ml-4 relative"><div class="w-[2px] h-full bg-zinc-400 hover:bg-brand-accent transition-colors"></div><div class="w-2.5 h-2.5 rounded-full border-2 border-zinc-400 hover:border-brand-accent hover:bg-brand-accent transition-all"></div></div>
+
+                    <div class="relative w-full sm:w-auto flex justify-center">
+                        <div class="flex items-center h-12 text-right cursor-pointer opacity-75 hover:opacity-100 transition-opacity" id="hero-soluciones-btn">
+                            <div class="flex flex-col justify-end w-52 border-b-2 border-zinc-500 hover:border-brand-accent transition-colors pb-2">
+                                <span class="text-white font-bold uppercase tracking-widest text-xs hover:text-brand-accent transition-colors flex justify-end items-center gap-1">Ver Industrias
+                                    <svg class="w-3 h-3 transition-transform" id="hero-soluciones-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                                </span>
+                            </div>
+                            <div class="flex flex-col items-center justify-end h-full ml-4 relative">
+                                <div class="w-[2px] h-full bg-zinc-500"></div>
+                                <div class="w-2.5 h-2.5 rounded-full border-2 border-zinc-500"></div>
+                            </div>
                         </div>
-                        <div id="hero-soluciones-menu" class="absolute top-16 right-0 w-[200px] sm:w-max bg-brand-card border border-brand-border rounded-md shadow-2xl opacity-0 invisible transition-all duration-300 flex flex-col py-2 z-[999] text-left">
-                            <a href="clinicas.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Clínicas</a>
-                            <a href="consultorios.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Consultorios</a>
-                            <a href="real-estate.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Real Estate</a>
-                            <a href="lotes-autos.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Lotes Autos</a>
-                            <a href="pymes.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Pymes</a>
-                            <a href="influencers.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium">Influencers</a>
-                            <a href="managers.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium border-t border-white/5 mt-1 pt-3">Managers</a>
-                            <a href="motores-conversion.html" class="px-5 py-2 text-[9px] hover:bg-[#111] hover:text-brand-accent text-zinc-500 transition-colors uppercase tracking-wider font-medium border-t border-white/5 mt-1 pt-3">Motores-conversion</a>
+                        <div id="hero-soluciones-menu" class="absolute top-14 right-0 w-[210px] bg-brand-card border border-white/10 rounded-lg shadow-2xl opacity-0 invisible transition-all duration-300 flex flex-col py-2 z-[999] text-left">
+                            <a href="clinicas.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Clínicas</a>
+                            <a href="consultorios.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Consultorios</a>
+                            <a href="real-estate.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Real Estate</a>
+                            <a href="lotes-autos.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Lotes de Autos</a>
+                            <a href="pymes.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Pymes</a>
+                            <a href="influencers.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Influencers</a>
+                            <a href="managers.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium border-t border-white/5 mt-1 pt-2.5">Managers</a>
+                            <a href="motores-conversion.html" class="px-5 py-2 text-[10px] hover:bg-[#111] hover:text-brand-accent text-zinc-400 transition-colors uppercase tracking-wider font-medium">Motores de Conversión</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="soluciones" class="py-32 px-6 max-w-7xl mx-auto border-t border-brand-border mt-10">
-            <div class="mb-20 text-center md:text-left relative">
-                <div class="absolute -left-10 top-30 w-1 h-20 bg-brand-accent blur-sm opacity-30 hidden md:block"></div>
-                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white mb-5 leading-tight">Infraestructura Industrial.</h2>
-                <p class="text-zinc-400 text-lg max-w-2xl font-light mx-auto md:mx-0">Sistemas autónomos End-to-End diseñados para operar sin intervención y escalar facturación.</p>
+        <!-- ════════════════════════════════════════════════════════════════════ -->
+        <!-- 2. LOS 2 SLIDERS INTERACTIVOS (6 páginas cada uno)                   -->
+        <!--    Cuando generes las imágenes en Flow, guárdalas en assets/sliders/ -->
+        <!--    como s1-01.png ... s1-06.png y s2-01.png ... s2-06.png.           -->
+        <!--    Mientras tanto, el fondo arquitectónico SVG/CSS cubre todo.       -->
+        <!-- ════════════════════════════════════════════════════════════════════ -->
+        <section id="arquitectura" class="relative z-10 py-24 px-6 max-w-6xl mx-auto border-t border-white/5">
+            <div class="mb-14 text-center">
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-brand-accent block mb-3">Diagnóstico y Arquitectura</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">Del cuello de botella al control total.</h2>
+                <p class="text-zinc-400 text-base md:text-lg font-light max-w-2xl mx-auto">Desliza ambas guías visuales para entender por qué un servidor físico local conectado a la nube supera a cualquier app genérica.</p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
-                <div class="service-card rounded-xl p-10 flex flex-col group border border-brand-border hover:border-brand-borderHover transition-all">
-                    <div class="dot-pattern"></div><div class="light-sweep"></div>
-                    <div class="relative z-10 flex flex-col h-full">
-                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-brand-border flex items-center justify-center mb-10 group-hover:border-brand-accent/20 transition-colors shadow-inner relative"><div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accentTranslucent group-hover:border-brand-accent transition-colors"></div><svg class="w-6 h-6 text-zinc-600 group-hover:text-brand-accent transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Agentes de Voz IA</h3>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors mb-2">Teleoperadores autónomos entrenados en acento local.</p>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors">Pre-califican leads y agendan citas médicas 24/7 sin tiempos de espera.</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+
+                <!-- SLIDER 1: El Problema y la Soberanía Local -->
+                <div class="flex flex-col gap-4" data-slider-wrapper="slider-1">
+                    <div class="flex items-center justify-between px-1">
+                        <div>
+                            <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#ff6b57]">Slider 01 · Problema</span>
+                            <h3 class="text-lg font-bold text-white tracking-tight">Soberanía Local vs. Caos Manual</h3>
+                        </div>
+                        <span class="text-xs font-mono text-zinc-400 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md" data-counter="slider-1">01 / 06</span>
+                    </div>
+
+                    <!-- Contenedor Slider 1 (cambia aspect-[4/5] a aspect-[16/9] si algún día generas imágenes horizontales) -->
+                    <div id="slider-1" class="relative aspect-[4/5] max-h-[600px] w-full rounded-2xl overflow-hidden border border-white/10 bg-[#050507] shadow-[0_25px_60px_rgba(0,0,0,0.65)] group select-none" tabindex="0" aria-label="Slider 1: El Problema y la Soberanía Local">
+                        <div class="qai-slider-track" data-track>
+
+                            <!-- Slide 1.1 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(255,107,87,0.22),rgba(15,8,8,0.95)_62%,#020202)] flex items-center justify-center">
+                                    <div class="float-slow opacity-70 -mt-16">
+                                        <svg class="w-28 h-28 text-[#ff6b57] drop-shadow-[0_0_24px_rgba(255,107,87,0.45)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.9">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-01.png" alt="El coste de esperar sin IA" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-[#ff6b57] mb-2">Diagnóstico</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Cada minuto sin responder te cuesta un cliente.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Mensajes acumulados, seguimientos olvidados y oportunidades que se lleva tu competencia.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 1.2 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(165,216,255,0.22),rgba(8,14,22,0.95)_62%,#020202)] flex items-center justify-center">
+                                    <div class="w-40 h-52 rounded-xl border border-[#a5d8ff]/35 bg-white/[0.03] backdrop-blur-sm flex items-center justify-center -mt-16 shadow-[0_0_40px_rgba(165,216,255,0.12)] float-slow">
+                                        <svg class="w-20 h-20 text-[#a5d8ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-02.png" alt="Clínicas y consultorios" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-[#a5d8ff] mb-2">Salud y Clínicas</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Agendas colapsadas. Datos sensibles expuestos.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">El triaje manual ralentiza la atención de tus pacientes y satura a tu recepción.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 1.3 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(165,216,255,0.2),rgba(8,14,22,0.95)_62%,#020202)] flex items-center justify-center">
+                                    <div class="w-40 h-52 rounded-xl border border-[#a5d8ff]/35 bg-white/[0.03] flex items-center justify-center -mt-16 float-slow">
+                                        <svg class="w-20 h-20 text-[#a5d8ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-03.png" alt="Despachos legales" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-[#a5d8ff] mb-2">Legal y Despachos</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Confidencialidad absoluta sin nubes públicas.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Subir expedientes y contratos a herramientas genéricas multiplica el riesgo operativo.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 1.4 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(165,216,255,0.2),rgba(8,14,22,0.95)_62%,#020202)] flex items-center justify-center gap-4">
+                                    <div class="w-28 h-40 rounded-xl border border-[#a5d8ff]/35 bg-white/[0.03] flex items-center justify-center -mt-14 float-slow">
+                                        <svg class="w-12 h-12 text-[#a5d8ff]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.1"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+                                    </div>
+                                    <div class="w-28 h-40 rounded-xl border border-[#a5d8ff]/25 bg-white/[0.02] flex items-center justify-center -mt-20">
+                                        <svg class="w-12 h-12 text-[#a5d8ff]/80" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.1"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-04.png" alt="Spas y consultorías" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-[#a5d8ff] mb-2">Spas y Consultorías</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Tu equipo pierde horas en tareas repetitivas.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Reservas duplicadas, presupuestos tardíos y cero trazabilidad entre canales.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 1.5 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(245,158,11,0.22),rgba(16,12,6,0.95)_62%,#020202)] flex items-center justify-center">
+                                    <div class="float-slow -mt-16 opacity-80">
+                                        <svg class="w-28 h-28 text-amber-400 drop-shadow-[0_0_24px_rgba(245,158,11,0.4)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.9">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3m0 3h.01" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-05.png" alt="El cuello de botella de las apps lentas" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-400 mb-2">El Cuello de Botella</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Otra app en la nube no resuelve tu operación.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Latencia, caídas externas y facturas crecientes por cada interacción.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 1.6 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,159,0.25),rgba(4,16,12,0.95)_62%,#020202)] flex items-center justify-center">
+                                    <div class="float-slow -mt-16">
+                                        <svg class="w-28 h-28 text-brand-accent drop-shadow-[0_0_28px_rgba(0,255,159,0.5)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.95">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s1-06.png" alt="Soberanía AI local" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accent mb-2">Soberanía AI</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Es hora de ser dueño de tu propia IA.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Procesamiento físico dentro de tus oficinas. Cero exposición. Control total.</p>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Controles Slider 1 -->
+                        <button type="button" data-prev="slider-1" aria-label="Diapositiva anterior" class="absolute left-3 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/55 border border-white/15 text-white flex items-center justify-center opacity-80 hover:opacity-100 hover:border-brand-accent/60 hover:text-brand-accent transition-all backdrop-blur-md">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+                        </button>
+                        <button type="button" data-next="slider-1" aria-label="Siguiente diapositiva" class="absolute right-3 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/55 border border-white/15 text-white flex items-center justify-center opacity-80 hover:opacity-100 hover:border-brand-accent/60 hover:text-brand-accent transition-all backdrop-blur-md">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                        </button>
+
+                        <!-- Barras de progreso Slider 1 -->
+                        <div class="absolute bottom-4 left-6 right-6 z-30 flex gap-2" data-dots="slider-1"></div>
                     </div>
                 </div>
-                <div class="service-card rounded-xl p-10 flex flex-col group border border-brand-border hover:border-brand-borderHover transition-all">
-                    <div class="dot-pattern"></div><div class="light-sweep"></div>
-                    <div class="relative z-10 flex flex-col h-full">
-                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-brand-border flex items-center justify-center mb-10 group-hover:border-green-500/20 transition-colors shadow-inner relative"><div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accentTranslucent group-hover:border-green-500 transition-colors"></div><svg class="w-6 h-6 text-zinc-600 group-hover:text-green-500 transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Atención WhatsApp</h3>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors mb-2">Embudos de venta y atención automatizada vía WhatsApp API.</p>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors">Captura de datos y cierre integrado a tu CRM.</p>
+
+                <!-- SLIDER 2: Arquitectura Híbrida (AI Local + Base de Datos en la Nube) -->
+                <div class="flex flex-col gap-4" data-slider-wrapper="slider-2">
+                    <div class="flex items-center justify-between px-1">
+                        <div>
+                            <span class="text-[10px] font-black uppercase tracking-[0.2em] text-brand-accent">Slider 02 · Solución</span>
+                            <h3 class="text-lg font-bold text-white tracking-tight">Arquitectura Híbrida (Local + Nube)</h3>
+                        </div>
+                        <span class="text-xs font-mono text-zinc-400 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md" data-counter="slider-2">01 / 06</span>
+                    </div>
+
+                    <div id="slider-2" class="relative aspect-[4/5] max-h-[600px] w-full rounded-2xl overflow-hidden border border-brand-accent/20 bg-[#050507] shadow-[0_25px_60px_rgba(0,0,0,0.65)] group select-none" tabindex="0" aria-label="Slider 2: Arquitectura Híbrida AI Local y Nube">
+                        <div class="qai-slider-track" data-track>
+
+                            <!-- Slide 2.1 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,159,0.26),rgba(5,15,12,0.96)_62%,#020202)] flex items-center justify-center">
+                                    <div class="w-36 h-48 rounded-2xl border border-brand-accent/40 bg-white/[0.03] flex flex-col items-center justify-center gap-4 -mt-16 float-slow shadow-[0_0_50px_rgba(0,255,159,0.16)]">
+                                        <svg class="w-16 h-16 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.1"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" /></svg>
+                                        <div class="w-14 h-1 rounded-full bg-brand-accent/70 shadow-[0_0_12px_#00ff9f]"></div>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s2-01.png" alt="Servidor físico de IA local" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accent mb-2">01 · Infraestructura</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Tu propio servidor de IA en tu oficina.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Hardware dedicado de producción instalado en tu negocio, silencioso y sin cuotas por token.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2.2 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,159,0.22),rgba(4,14,12,0.96)_62%,#020202)] flex items-center justify-center">
+                                    <div class="spin-slow -mt-16 opacity-80">
+                                        <svg class="w-28 h-28 text-brand-accent drop-shadow-[0_0_24px_rgba(0,255,159,0.45)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.95"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s2-02.png" alt="Agentes locales en producción" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accent mb-2">02 · Agentes Locales</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Flujos autónomos trabajando 24/7.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Triaje médico, calificación comercial, redacción y seguimiento ejecutados localmente sin pausas.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2.3 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_28%,rgba(59,130,246,0.28),transparent_48%),radial-gradient(circle_at_50%_68%,rgba(0,255,159,0.22),#020202_65%)] flex flex-col items-center justify-center gap-3">
+                                    <svg class="w-16 h-16 text-brand-accentBlue float-slow -mt-12" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.1"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" /></svg>
+                                    <div class="w-[2px] h-16 bg-gradient-to-b from-brand-accentBlue via-white to-brand-accent opacity-80"></div>
+                                    <svg class="w-12 h-12 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                                </div>
+                                <img src="assets/sliders/s2-03.png" alt="Túnel cifrado hacia la nube" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accentBlue mb-2">03 · Túnel Cifrado</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">De tu servidor a la nube, con cifrado total.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Solo viajan los datos autorizados mediante canales protegidos de extremo a extremo.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2.4 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(59,130,246,0.28),rgba(4,10,20,0.96)_62%,#020202)] flex items-center justify-center">
+                                    <div class="float-slow -mt-16">
+                                        <svg class="w-28 h-28 text-brand-accentBlue drop-shadow-[0_0_26px_rgba(59,130,246,0.45)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="0.95"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s2-04.png" alt="Base de datos en la nube sincronizada" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accentBlue mb-2">04 · Base de Datos Nube</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Sincronizado con tu CRM, agendas y WhatsApp.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">El cómputo pesado vive en tu local; tus datos actualizados están accesibles desde cualquier lugar.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2.5 -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,159,0.22),rgba(4,12,16,0.96)_62%,#020202)] flex items-center justify-center">
+                                    <div class="w-40 h-40 rounded-full border border-brand-accent/40 shadow-[0_0_50px_rgba(0,255,159,0.2),inset_0_0_30px_rgba(59,130,246,0.2)] flex items-center justify-center -mt-16 float-slow">
+                                        <svg class="w-16 h-16 text-brand-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.3"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s2-05.png" alt="Continuidad operativa cero caídas" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/55 to-[#020202]/25 flex flex-col justify-end p-7 sm:p-8">
+                                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accent mb-2">05 · Cero Caídas</span>
+                                    <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Tu operación nunca se detiene.</h4>
+                                    <p class="text-sm text-zinc-300 font-light leading-relaxed pb-6">Incluso si fallan APIs o servicios externos, tus procesos críticos siguen activos en local.</p>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2.6: Cierre + logo + CTA -->
+                            <div class="qai-slide">
+                                <div class="absolute inset-0 z-0 bg-[radial-gradient(circle_at_50%_38%,rgba(0,255,159,0.24),rgba(59,130,246,0.14)_36%,#020202_70%)] flex items-center justify-center">
+                                    <div class="w-44 h-44 rounded-full border border-brand-accent/35 shadow-[0_0_60px_rgba(0,255,159,0.2)] flex items-center justify-center -mt-20">
+                                        <svg class="w-24 h-24 text-zinc-200 drop-shadow-[0_0_18px_rgba(0,255,159,0.35)]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                                    </div>
+                                </div>
+                                <img src="assets/sliders/s2-06.png" alt="Consultoría AI Local quickAI" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-10" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 z-20 bg-gradient-to-t from-[#020202] via-[#020202]/60 to-[#020202]/30 flex flex-col justify-between p-7 sm:p-8">
+                                    <div class="flex items-center gap-2">
+                                        <img src="logo-sin-fondo.png" alt="quickAI.io" class="h-8 w-auto drop-shadow-[0_0_12px_rgba(0,255,159,0.45)]" onerror="this.style.display='none'">
+                                        <span class="text-xs font-bold text-white/90 tracking-tight">quickAI<span class="text-brand-accent">.io</span></span>
+                                    </div>
+                                    <div class="pb-6">
+                                        <span class="text-[10px] font-black uppercase tracking-[0.22em] text-brand-accent mb-2 block">Consultoría AI Local</span>
+                                        <h4 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-tight mb-3">Tu propia IA. En tu servidor. Conectada a la nube.</h4>
+                                        <p class="text-sm text-zinc-300 font-light leading-relaxed mb-5">Agenda tu auditoría técnica gratuita de 20 minutos.</p>
+                                        <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20mi%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand-accent text-[#020202] text-xs font-black uppercase tracking-wider hover:bg-white transition-colors shadow-[0_0_24px_rgba(0,255,159,0.35)]">
+                                            Agendar Auditoría
+                                            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Controles Slider 2 -->
+                        <button type="button" data-prev="slider-2" aria-label="Diapositiva anterior" class="absolute left-3 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/55 border border-white/15 text-white flex items-center justify-center opacity-80 hover:opacity-100 hover:border-brand-accent/60 hover:text-brand-accent transition-all backdrop-blur-md">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+                        </button>
+                        <button type="button" data-next="slider-2" aria-label="Siguiente diapositiva" class="absolute right-3 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/55 border border-white/15 text-white flex items-center justify-center opacity-80 hover:opacity-100 hover:border-brand-accent/60 hover:text-brand-accent transition-all backdrop-blur-md">
+                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+                        </button>
+
+                        <!-- Barras de progreso Slider 2 -->
+                        <div class="absolute bottom-4 left-6 right-6 z-30 flex gap-2" data-dots="slider-2"></div>
                     </div>
                 </div>
-                <div class="service-card rounded-xl p-10 flex flex-col group border border-brand-border hover:border-brand-borderHover transition-all">
+
+            </div>
+            <p class="text-[11px] text-zinc-600 text-center mt-8">Usa las flechas, desliza en móvil o coloca tus renders en <code class="text-zinc-400">assets/sliders/s1-01.png</code> … <code class="text-zinc-400">s2-06.png</code>.</p>
+        </section>
+
+        <!-- ════════════════════════════════════════════════════════════════════ -->
+        <!-- 3. VIDEO EXPLICATIVO (38s vertical 9:16 + capítulos interactivos)    -->
+        <!--    Copia tu video renombrado a assets/video/consultoria-ai-local.mp4 -->
+        <!-- ════════════════════════════════════════════════════════════════════ -->
+        <section id="demo-video" class="relative z-10 py-24 px-6 max-w-6xl mx-auto border-t border-white/5">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- Video vertical -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-[330px] aspect-[9/16] rounded-[26px] overflow-hidden border border-brand-accent/25 bg-[#050507] shadow-[0_30px_80px_rgba(0,0,0,0.75),0_0_50px_rgba(0,255,159,0.08)]">
+                        <!-- Fondo de respaldo si el archivo mp4 aún no está subido -->
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-[radial-gradient(circle_at_50%_40%,rgba(0,255,159,0.16),#020202_70%)] z-0">
+                            <img src="logo-sin-fondo.png" alt="quickAI.io" class="h-14 w-auto mb-5 opacity-80" onerror="this.style.display='none'">
+                            <p class="text-xs font-bold text-white uppercase tracking-widest mb-2">Demo Consultoría AI Local</p>
+                            <p class="text-[11px] text-zinc-400 leading-relaxed">Coloca tu video en<br><code class="text-brand-accent">assets/video/consultoria-ai-local.mp4</code></p>
+                        </div>
+                        <video id="demo-video-player" class="relative z-10 w-full h-full object-cover" controls playsinline preload="metadata" onerror="this.style.display='none'">
+                            <source src="assets/video/consultoria-ai-local.mp4" type="video/mp4">
+                            Tu navegador no soporta reproducción de video HTML5.
+                        </video>
+                    </div>
+                </div>
+
+                <!-- Capítulos + copy -->
+                <div class="lg:col-span-7">
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-brand-accent block mb-3">Recorrido en 38 Segundos</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight mb-5">Mira cómo tu oficina se vuelve autónoma.</h2>
+                    <p class="text-zinc-400 text-base font-light leading-relaxed mb-8">Pulsa cualquier etapa para saltar directamente al momento exacto del video y ver cómo eliminamos el cuello de botella sin exponer tus datos.</p>
+
+                    <div class="space-y-3 mb-10">
+                        <button type="button" data-seek="0" class="w-full text-left glass-panel border border-white/10 hover:border-[#ff6b57]/50 rounded-xl p-4 transition-all flex items-center gap-4 group">
+                            <span class="font-mono text-xs font-bold text-[#ff6b57] bg-[#ff6b57]/10 px-2.5 py-1 rounded">00:00</span>
+                            <div>
+                                <div class="text-sm font-bold text-white group-hover:text-[#ff6b57] transition-colors">El Problema: El cuello de botella operativo</div>
+                                <div class="text-xs text-zinc-400 font-light">Mensajes acumulados, espera manual y clientes que se enfrían.</div>
+                            </div>
+                        </button>
+                        <button type="button" data-seek="10" class="w-full text-left glass-panel border border-white/10 hover:border-[#a5d8ff]/50 rounded-xl p-4 transition-all flex items-center gap-4 group">
+                            <span class="font-mono text-xs font-bold text-[#a5d8ff] bg-[#a5d8ff]/10 px-2.5 py-1 rounded">00:10</span>
+                            <div>
+                                <div class="text-sm font-bold text-white group-hover:text-[#a5d8ff] transition-colors">Clínicas, Abogados, Spas y Consultorías</div>
+                                <div class="text-xs text-zinc-400 font-light">Agendas colapsadas, expedientes dispersos y tareas repetitivas.</div>
+                            </div>
+                        </button>
+                        <button type="button" data-seek="20" class="w-full text-left glass-panel border border-white/10 hover:border-brand-accent/50 rounded-xl p-4 transition-all flex items-center gap-4 group">
+                            <span class="font-mono text-xs font-bold text-brand-accent bg-brand-accent/10 px-2.5 py-1 rounded">00:20</span>
+                            <div>
+                                <div class="text-sm font-bold text-white group-hover:text-brand-accent transition-colors">La Solución: Servidor AI Local + Nube</div>
+                                <div class="text-xs text-zinc-400 font-light">Hardware en tu oficina sincronizado en tiempo real por túnel cifrado.</div>
+                            </div>
+                        </button>
+                        <button type="button" data-seek="30" class="w-full text-left glass-panel border border-white/10 hover:border-brand-accentBlue/50 rounded-xl p-4 transition-all flex items-center gap-4 group">
+                            <span class="font-mono text-xs font-bold text-brand-accentBlue bg-brand-accentBlue/10 px-2.5 py-1 rounded">00:30</span>
+                            <div>
+                                <div class="text-sm font-bold text-white group-hover:text-brand-accentBlue transition-colors">Privacidad absoluta y cero caídas</div>
+                                <div class="text-xs text-zinc-400 font-light">Tu propia IA, bajo tu control, lista para escalar producción.</div>
+                            </div>
+                        </button>
+                    </div>
+
+                    <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20vi%20el%20video%20y%20quiero%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-brand-accent text-[#020202] text-xs font-black uppercase tracking-widest hover:bg-white transition-colors shadow-[0_0_28px_rgba(0,255,159,0.28)]">
+                        Solicitar Diagnóstico en WhatsApp
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ════════════════════════════════════════════ -->
+        <!-- 4. INFRAESTRUCTURA Y SERVICIOS               -->
+        <!-- ════════════════════════════════════════════ -->
+        <section id="soluciones" class="py-28 px-6 max-w-7xl mx-auto border-t border-white/5">
+            <div class="mb-16 text-center md:text-left relative">
+                <div class="absolute -left-8 top-0 w-1 h-20 bg-brand-accent blur-sm opacity-30 hidden md:block"></div>
+                <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-white mb-4 leading-tight">Infraestructura de AI Local.</h2>
+                <p class="text-zinc-400 text-lg max-w-2xl font-light mx-auto md:mx-0">Instalamos el servidor, entrenamos tus agentes y conectamos tu base de datos en la nube End-to-End.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="service-card rounded-xl p-10 flex flex-col group">
                     <div class="dot-pattern"></div><div class="light-sweep"></div>
-                    <div class="relative z-10 flex flex-col h-full">
-                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-brand-border flex items-center justify-center mb-10 group-hover:border-brand-accentBlue/20 transition-colors shadow-inner relative"><div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accentTranslucent group-hover:border-brand-accentBlue transition-colors"></div><svg class="w-6 h-6 text-zinc-600 group-hover:text-brand-accentBlue transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg></div>
-                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Motores de Procesos</h3>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors mb-2">Conectamos tus sistemas (CRM, Web, Email).</p>
-                        <p class="text-zinc-500 text-sm leading-relaxed flex-grow font-light group-hover:text-zinc-400 transition-colors">Extracción de leads y orquestación de flujos automática.</p>
+                    <div class="card-inner flex flex-col h-full">
+                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-white/10 flex items-center justify-center mb-8 group-hover:border-brand-accent/40 transition-colors shadow-inner relative">
+                            <div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accent/30 group-hover:border-brand-accent transition-colors"></div>
+                            <svg class="w-6 h-6 text-zinc-500 group-hover:text-brand-accent transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Servidores y Agentes Locales</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed font-light mb-2">Instalación y puesta a punto de hardware dedicado en tus oficinas para correr modelos de IA en producción.</p>
+                        <p class="text-zinc-500 text-sm leading-relaxed font-light">Procesamiento privado de expedientes, triaje, voz y tareas internas 24/7 sin depender de cuotas por token.</p>
+                    </div>
+                </div>
+
+                <div class="service-card rounded-xl p-10 flex flex-col group">
+                    <div class="dot-pattern"></div><div class="light-sweep"></div>
+                    <div class="card-inner flex flex-col h-full">
+                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-white/10 flex items-center justify-center mb-8 group-hover:border-green-500/40 transition-colors shadow-inner relative">
+                            <div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accent/30 group-hover:border-green-500 transition-colors"></div>
+                            <svg class="w-6 h-6 text-zinc-500 group-hover:text-green-500 transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Atención Omnicanal y WhatsApp</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed font-light mb-2">Embudos comerciales y de citas conectados por WhatsApp API y agentes de voz.</p>
+                        <p class="text-zinc-500 text-sm leading-relaxed font-light">Calificación inmediata de leads y agendamiento automático integrado con tu recepción.</p>
+                    </div>
+                </div>
+
+                <div class="service-card rounded-xl p-10 flex flex-col group">
+                    <div class="dot-pattern"></div><div class="light-sweep"></div>
+                    <div class="card-inner flex flex-col h-full">
+                        <div class="w-12 h-12 rounded-lg bg-brand-card border border-white/10 flex items-center justify-center mb-8 group-hover:border-brand-accentBlue/40 transition-colors shadow-inner relative">
+                            <div class="absolute top-0 left-0 w-3 h-3 border-l-2 border-t-2 border-brand-accentBlue/40 group-hover:border-brand-accentBlue transition-colors"></div>
+                            <svg class="w-6 h-6 text-zinc-500 group-hover:text-brand-accentBlue transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-4 tracking-tight">Base de Datos en la Nube</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed font-light mb-2">Sincronización cifrada entre tu servidor local, CRM, web y correo.</p>
+                        <p class="text-zinc-500 text-sm leading-relaxed font-light">Trazabilidad total y acceso seguro en tiempo real desde cualquier sede o dispositivo.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="relative z-10 py-32 border-t border-brand-border bg-[#020202]">
+        <!-- ════════════════════════════════════════════ -->
+        <!-- 5. CASOS DE ÉXITO (rutas originales intactas) -->
+        <!-- ════════════════════════════════════════════ -->
+        <section class="relative z-10 py-28 border-t border-white/5 bg-[#020202]">
             <div class="max-w-7xl mx-auto px-6">
                 <div class="text-brand-accent text-2xl md:text-3xl mb-1 text-center tracking-[0.2em]">★★★★★</div>
                 <h2 class="text-zinc-500 text-xs font-black uppercase tracking-[0.2em] mb-4 text-center">Casos de <span class="text-brand-accent">Éxito</span></h2>
-                <p class="text-4xl md:text-5xl font-extrabold text-white tracking-tighter max-w-2xl mx-auto text-center mb-24">Soluciones reales. Resultados industriales.</p>
+                <p class="text-4xl md:text-5xl font-extrabold text-white tracking-tighter max-w-2xl mx-auto text-center mb-20">Soluciones reales. Resultados industriales.</p>
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-                    <div class="glass-panel rounded-2xl p-8 border border-brand-border group relative flex flex-col hover:border-brand-accent/30 transition-colors">
+                    <div class="glass-panel rounded-2xl p-8 border border-white/10 group relative flex flex-col hover:border-brand-accent/30 transition-colors overflow-hidden">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-[radial-gradient(circle_at_center,rgba(0,255,159,0.05)_0%,transparent_70%)]"></div>
                         <div class="relative z-10 flex-grow flex flex-col">
-                            <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-6"><h4 class="text-zinc-500 text-[10px] font-black uppercase tracking-widest">Empresa: <span class="text-white">AJ Solutions</span></h4><span class="text-[10px] font-bold bg-brand-accent/10 text-brand-accent px-2 py-1 rounded">HVAC</span></div>
+                            <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-6">
+                                <h4 class="text-zinc-500 text-[10px] font-black uppercase tracking-widest">Empresa: <span class="text-white">AJ Solutions</span></h4>
+                                <span class="text-[10px] font-bold bg-brand-accent/10 text-brand-accent px-2 py-1 rounded">HVAC</span>
+                            </div>
                             <p class="text-white text-2xl font-bold tracking-tight mb-3">Motor de Ventas y Captura de Leads</p>
                             <p class="text-zinc-400 text-sm font-light leading-relaxed mb-10">Unificación de datos dispersos y automatización de embudos comerciales por WhatsApp, desde el primer contacto hasta el seguimiento estructurado.</p>
                             <div class="grid grid-cols-3 gap-4 mt-auto">
@@ -277,30 +892,37 @@
                             </div>
                         </div>
                     </div>
-                    <div class="glass-panel rounded-2xl p-8 border border-brand-border group relative flex flex-col hover:border-brand-accent/30 transition-colors">
+                    <div class="glass-panel rounded-2xl p-8 border border-white/10 group relative flex flex-col hover:border-brand-accent/30 transition-colors overflow-hidden">
                         <div class="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-[radial-gradient(circle_at_center,rgba(0,255,159,0.05)_0%,transparent_70%)]"></div>
                         <div class="relative z-10 flex-grow flex flex-col">
-                            <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-6"><h4 class="text-zinc-500 text-[10px] font-black uppercase tracking-widest">Cliente: <span class="text-white">Clínica Dental</span></h4><span class="text-[10px] font-bold bg-brand-accent/10 text-brand-accent px-2 py-1 rounded">Salud</span></div>
+                            <div class="flex items-center justify-between border-b border-white/5 pb-4 mb-6">
+                                <h4 class="text-zinc-500 text-[10px] font-black uppercase tracking-widest">Cliente: <span class="text-white">Clínica Dental</span></h4>
+                                <span class="text-[10px] font-bold bg-brand-accent/10 text-brand-accent px-2 py-1 rounded">Salud</span>
+                            </div>
                             <p class="text-white text-2xl font-bold tracking-tight mb-3">Agenda Automática y Triaje IA</p>
                             <p class="text-zinc-400 text-sm font-light leading-relaxed mb-10">Reducción drástica de la carga administrativa manual. El sistema de IA califica urgencias médicas, responde dudas y agenda citas de forma 100% autónoma por WhatsApp.</p>
-                            <div class="flex justify-center mt-auto"><img src="casos-exito-clinica-dental/clinica-dental2.png" alt="clínica dental captura" class="w-1/2 object-contain rounded-lg border border-white/5 shadow-2xl"></div>
+                            <div class="flex justify-center mt-auto">
+                                <img src="casos-exito-clinica-dental/clinica-dental2.png" alt="clínica dental captura" class="w-1/2 object-contain rounded-lg border border-white/5 shadow-2xl">
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="contacto" class="py-36 relative overflow-hidden border-t border-brand-border bg-[#010101]">
-            <div class="absolute inset-0 circuit-bg opacity-5"></div>
-            <div class="absolute inset-0 bg-glow-accent opacity-10"></div>
+        <!-- ════════════════════════════════════════════ -->
+        <!-- 6. CONTACTO / CIERRE                         -->
+        <!-- ════════════════════════════════════════════ -->
+        <section id="contacto" class="py-32 relative overflow-hidden border-t border-white/5 bg-[#010101]">
+            <div class="absolute inset-0 bg-glow-accent opacity-40 pointer-events-none"></div>
             <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
-                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-8 tracking-tighter leading-[0.95]">Tu operación <br> merece ser autónoma.</h2>
-                <p class="text-zinc-400 text-lg mb-4 max-w-2xl mx-auto font-light">Agenda una sesión de descubrimiento de 20 minutos.</p>
-                <p class="text-zinc-400 text-lg mb-14 max-w-2xl mx-auto font-light">Analizaremos tu flujo actual de clientes y te diremos exactamente dónde la IA industrial puede multiplicar tu rentabilidad.</p>
-                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="group flex items-center justify-center gap-2 mx-auto w-max cursor-pointer">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-white mb-7 tracking-tighter leading-[1.02]">Tu IA local merece<br>trabajar para ti.</h2>
+                <p class="text-zinc-400 text-lg mb-3 max-w-2xl mx-auto font-light">Agenda una sesión de arquitectura de 20 minutos.</p>
+                <p class="text-zinc-400 text-lg mb-12 max-w-2xl mx-auto font-light">Revisamos tu flujo actual, dimensionamos el servidor ideal y te mostramos cómo sincronizarlo de forma segura con tu nube.</p>
+                <a href="https://wa.me/34677304620?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" class="group flex items-center justify-center gap-2 mx-auto w-max cursor-pointer">
                     <div class="w-2.5 h-2.5 rounded-full border-2 border-brand-accent group-hover:bg-brand-accent group-hover:scale-125 transition-all duration-300"></div>
                     <div class="h-[1px] w-12 bg-brand-accent"></div>
-                    <span class="text-brand-accent font-bold text-sm uppercase tracking-widest group-hover:text-white transition-colors px-4">Contactar Arquitecto IA</span>
+                    <span class="text-brand-accent font-bold text-sm uppercase tracking-widest group-hover:text-white transition-colors px-4">Contactar Arquitecto AI Local</span>
                     <div class="h-[1px] w-12 bg-brand-accent"></div>
                     <div class="w-2.5 h-2.5 rounded-full bg-brand-accent shadow-[0_0_10px_#00ff9f] group-hover:scale-125 transition-all duration-300"></div>
                 </a>
@@ -308,36 +930,34 @@
         </section>
     </main>
 
-    <footer class="border-t border-brand-border py-16 bg-brand-dark relative z-10">
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-16 bg-brand-dark relative z-10">
         <div class="social-icons-ios">
-  <a href="https://www.instagram.com/quickai.io?igsh=MWhqb2lyYXJpN3Fnbw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="ios-icon instagram-icon" aria-label="Instagram de quickAI">
-    <svg viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-    </svg>
-  </a>
-
-  <a href="https://www.tiktok.com/@quickai.io?_r=1&_t=ZN-94Zpb2q5GTu" target="_blank" rel="noopener noreferrer" class="ios-icon tiktok-icon" aria-label="TikTok de quickAI">
-    <svg viewBox="0 0 24 24" fill="currentColor">
-      <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.04.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
-    </svg>
-  </a>
-</div>
+            <a href="https://www.instagram.com/quickai.io?igsh=MWhqb2lyYXJpN3Fnbw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" class="ios-icon instagram-icon" aria-label="Instagram de quickAI">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@quickai.io?_r=1&_t=ZN-94Zpb2q5GTu" target="_blank" rel="noopener noreferrer" class="ios-icon tiktok-icon" aria-label="TikTok de quickAI">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.04.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+            </a>
+        </div>
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10 items-start text-center md:text-left">
                 <div class="flex flex-col items-center md:items-start gap-4">
-                    <a href="index.html" class="flex items-center group"><img src="logo-sin-fondo.png" alt="quickAI.io Logo" class="h-6 w-auto mr-2 opacity-50 group-hover:opacity-100 transition-opacity" onerror="this.style.display='none'"><span class="text-zinc-600 text-sm font-medium tracking-tighter group-hover:text-zinc-400">quickAI<span class="text-brand-accentTranslucent group-hover:text-brand-accent transition-colors">.io</span></span></a>
-                    <p class="text-zinc-700 text-xs mt-2">&copy; 2026 quickAI Agency.<br>Todos los derechos reservados.</p>
+                    <a href="index.html" class="flex items-center group">
+                        <img src="logo-sin-fondo.png" alt="quickAI.io Logo" class="h-6 w-auto mr-2 opacity-50 group-hover:opacity-100 transition-opacity" onerror="this.style.display='none'">
+                        <span class="text-zinc-500 text-sm font-medium tracking-tighter group-hover:text-zinc-300">quickAI<span class="text-brand-accent/60 group-hover:text-brand-accent transition-colors">.io</span></span>
+                    </a>
+                    <p class="text-zinc-600 text-xs mt-2">&copy; 2026 quickAI Agency.<br>Consultoría AI Local · Todos los derechos reservados.</p>
                 </div>
                 <div class="flex flex-col items-center gap-3">
-                    <span class="text-zinc-600 text-[10px] font-black uppercase tracking-widest mb-1 border-b border-brand-border pb-2">Contacto Directo</span>
+                    <span class="text-zinc-600 text-[10px] font-black uppercase tracking-widest mb-1 border-b border-white/10 pb-2">Contacto Directo</span>
                     <a href="mailto:hello@quickai.agency" class="text-zinc-400 hover:text-brand-accent text-sm font-light transition-colors mb-2">hello@quickai.agency</a>
                     <span class="text-zinc-600 text-[9px] font-black uppercase tracking-widest mb-0">Llamadas Directas</span>
-                    <a href="tel:+34677304620" class="text-zinc-400 hover:text-brand-accent text-sm font-light transition-colors flex items-center gap-2 group"><span class="text-lg drop-shadow-[0_0_6px_rgba(255,204,0,0.7)] group-hover:drop-shadow-[0_0_12px_rgba(255,204,0,1)] transition-all duration-300">🇪🇸</span> +34 677 304 620</a>
-                    
-                    <a href="tel:+524029053076" class="text-zinc-400 hover:text-brand-accent text-sm font-light transition-colors flex items-center gap-2 group"><span class="text-lg drop-shadow-[0_0_6px_rgba(0,180,80,0.7)] group-hover:drop-shadow-[0_0_12px_rgba(0,180,80,1)] transition-all duration-300">🇲🇽</span> +52 402 905 3076</a>
+                    <a href="tel:+34677304620" class="text-zinc-400 hover:text-brand-accent text-sm font-light transition-colors flex items-center gap-2"><span>🇪🇸</span> +34 677 304 620</a>
+                    <a href="tel:+524029053076" class="text-zinc-400 hover:text-brand-accent text-sm font-light transition-colors flex items-center gap-2"><span>🇲🇽</span> +52 402 905 3076</a>
                 </div>
                 <div class="flex flex-col items-center md:items-end gap-3">
-                    <span class="text-zinc-600 text-[10px] font-black uppercase tracking-widest mb-1 border-b border-brand-border pb-2">Legal y Soporte</span>
+                    <span class="text-zinc-600 text-[10px] font-black uppercase tracking-widest mb-1 border-b border-white/10 pb-2">Legal y Soporte</span>
                     <a href="faq.html" class="text-zinc-500 hover:text-white text-xs font-light transition-colors">Preguntas Frecuentes (FAQ)</a>
                     <a href="privacidad.html" class="text-zinc-500 hover:text-white text-xs font-light transition-colors">Política de Privacidad</a>
                     <a href="terminos.html" class="text-zinc-500 hover:text-white text-xs font-light transition-colors">Términos y Condiciones</a>
@@ -345,175 +965,339 @@
                 </div>
             </div>
         </div>
-        
     </footer>
 
-    <!-- BOTÓN WHATSAPP (se queda igual) -->
+    <!-- NOTA: Este botón conserva tu número original de México (+52 442 716 6069).
+         Los botones de cabecera/contacto apuntan a España (+34 677 304 620). Cambia el número aquí si deseas unificarlo. -->
     <div class="fixed bottom-6 right-6 z-[99] flex flex-col items-end gap-3">
-        <a href="https://wa.me/524427166069?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa." target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 bg-[#25D366] text-white px-4 py-3 rounded-full transition-all duration-300 group" style="animation: heartbeat-smooth 2s infinite; animation-delay: 0.3s;">
-            <span class="text-xs font-bold tracking-wider opacity-80 group-hover:opacity-100"></span>
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        <a href="https://wa.me/524427166069?text=Hola%20equipo%20de%20QuickAI,%20quiero%20agendar%20una%20auditor%C3%ADa%20de%20Consultor%C3%ADa%20AI%20Local." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp quickAI" class="flex items-center gap-2 bg-[#25D366] text-white px-4 py-3 rounded-full transition-all duration-300" style="animation: heartbeat-smooth 2s infinite; animation-delay: 0.3s;">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
         </a>
     </div>
 
-    <!-- SCRIPTS ORIGINALES -->
+    <!-- Scripts principales: menú, canvas sutil, 2 sliders y capítulos del video -->
     <script>
+        // Menú móvil
         const mobileBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
-        mobileBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+        if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => { mobileMenu.classList.toggle('hidden'); });
+        }
 
+        // Dropdown industrias del Hero
         const heroBtn = document.getElementById('hero-soluciones-btn');
         const heroMenu = document.getElementById('hero-soluciones-menu');
         const heroIcon = document.getElementById('hero-soluciones-icon');
-        if(heroBtn && heroMenu) {
-            heroBtn.addEventListener('click', (e) => { e.stopPropagation(); const isClosed = heroMenu.classList.contains('opacity-0'); if(isClosed) { heroMenu.classList.remove('opacity-0', 'invisible'); heroMenu.classList.add('opacity-100', 'visible'); heroIcon.classList.add('rotate-180'); } else { heroMenu.classList.add('opacity-0', 'invisible'); heroMenu.classList.remove('opacity-100', 'visible'); heroIcon.classList.remove('rotate-180'); } });
-            document.addEventListener('click', (e) => { if (!heroBtn.contains(e.target) && !heroMenu.contains(e.target)) { heroMenu.classList.add('opacity-0', 'invisible'); heroMenu.classList.remove('opacity-100', 'visible'); heroIcon.classList.remove('rotate-180'); } });
+        if (heroBtn && heroMenu) {
+            heroBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isClosed = heroMenu.classList.contains('opacity-0');
+                heroMenu.classList.toggle('opacity-0', !isClosed);
+                heroMenu.classList.toggle('invisible', !isClosed);
+                heroMenu.classList.toggle('opacity-100', isClosed);
+                heroMenu.classList.toggle('visible', isClosed);
+                if (heroIcon) heroIcon.classList.toggle('rotate-180', isClosed);
+            });
+            document.addEventListener('click', (e) => {
+                if (!heroBtn.contains(e.target) && !heroMenu.contains(e.target)) {
+                    heroMenu.classList.add('opacity-0', 'invisible');
+                    heroMenu.classList.remove('opacity-100', 'visible');
+                    if (heroIcon) heroIcon.classList.remove('rotate-180');
+                }
+            });
         }
 
+        // Fade de tarjetas laterales al hacer scroll
         let scrollTimer;
-        window.addEventListener('scroll', () => { document.body.classList.add('is-scrolling'); clearTimeout(scrollTimer); scrollTimer = setTimeout(() => { document.body.classList.remove('is-scrolling'); }, 150); });
+        window.addEventListener('scroll', () => {
+            document.body.classList.add('is-scrolling');
+            clearTimeout(scrollTimer);
+            scrollTimer = setTimeout(() => { document.body.classList.remove('is-scrolling'); }, 150);
+        }, { passive: true });
 
+        // Canvas de nodos locales (sobrio y respetuoso con prefers-reduced-motion)
         (function() {
             const canvas = document.getElementById('neural-network');
-            if (!canvas) return;
+            if (!canvas || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
             const ctx = canvas.getContext('2d');
             let width, height, particles = [];
-            const config = { particleCount: 80, maxDistance: 150, nodeColor: 'rgba(0, 255, 159, 0.5)', lineColor: 'rgba(59, 130, 246, 0.2)' };
-            function resize() { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; }
-            class Particle { constructor() { this.x = Math.random() * width; this.y = Math.random() * height; this.vx = (Math.random() - 0.5) * 1.5; this.vy = (Math.random() - 0.5) * 1.5; this.radius = Math.random() * 2 + 1; } update() { this.x += this.vx; this.y += this.vy; if (this.x < 0 || this.x > width) this.vx *= -1; if (this.y < 0 || this.y > height) this.vy *= -1; } draw() { ctx.beginPath(); ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2); ctx.fillStyle = config.nodeColor; ctx.fill(); } }
-            function initCanvas() { resize(); window.addEventListener('resize', resize); particles = []; for (let i = 0; i < config.particleCount; i++) { particles.push(new Particle()); } animateCanvas(); }
-            function animateCanvas() { ctx.clearRect(0, 0, width, height); for (let i = 0; i < particles.length; i++) { particles[i].update(); particles[i].draw(); for (let j = i + 1; j < particles.length; j++) { const dx = particles[i].x - particles[j].x; const dy = particles[i].y - particles[j].y; const distance = Math.sqrt(dx * dx + dy * dy); if (distance < config.maxDistance) { ctx.beginPath(); const opacity = 1 - (distance / config.maxDistance); ctx.strokeStyle = 'rgba(59, 130, 246, ' + (opacity * 0.5) + ')'; ctx.lineWidth = 1; ctx.moveTo(particles[i].x, particles[i].y); ctx.lineTo(particles[j].x, particles[j].y); ctx.stroke(); } } } requestAnimationFrame(animateCanvas); }
-            window.addEventListener('load', initCanvas);
+            const config = { particleCount: 48, maxDistance: 145 };
+            function resize() {
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = canvas.parentElement.offsetHeight || window.innerHeight;
+            }
+            class Node {
+                constructor() {
+                    this.x = Math.random() * width;
+                    this.y = Math.random() * height;
+                    this.vx = (Math.random() - 0.5) * 0.65;
+                    this.vy = (Math.random() - 0.5) * 0.65;
+                    this.r = Math.random() * 1.6 + 0.8;
+                    this.color = Math.random() > 0.4 ? 'rgba(0, 255, 159, 0.55)' : 'rgba(59, 130, 246, 0.55)';
+                }
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    if (this.x < 0 || this.x > width) this.vx *= -1;
+                    if (this.y < 0 || this.y > height) this.vy *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = this.color;
+                    ctx.fill();
+                }
+            }
+            function init() {
+                resize();
+                window.addEventListener('resize', resize);
+                particles = Array.from({ length: config.particleCount }, () => new Node());
+                animate();
+            }
+            function animate() {
+                ctx.clearRect(0, 0, width, height);
+                for (let i = 0; i < particles.length; i++) {
+                    particles[i].update();
+                    particles[i].draw();
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < config.maxDistance) {
+                            const alpha = (1 - dist / config.maxDistance) * 0.28;
+                            ctx.beginPath();
+                            ctx.strokeStyle = 'rgba(59, 130, 246, ' + alpha + ')';
+                            ctx.lineWidth = 0.9;
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+            window.addEventListener('load', init);
         })();
+
+        // Motor de Sliders (flechas, dots, swipe, teclado y autoplay pausable)
+        function initSlider(id, activeDotClass) {
+            const root = document.getElementById(id);
+            if (!root) return;
+            const track = root.querySelector('[data-track]');
+            const slides = track ? track.children : [];
+            const total = slides.length;
+            if (!total) return;
+
+            const dotsWrap = root.querySelector('[data-dots="' + id + '"]');
+            const counter = document.querySelector('[data-counter="' + id + '"]');
+            const prevBtn = root.querySelector('[data-prev="' + id + '"]');
+            const nextBtn = root.querySelector('[data-next="' + id + '"]');
+            let index = 0;
+            let timer = null;
+            let startX = 0;
+
+            const dots = [];
+            if (dotsWrap) {
+                for (let i = 0; i < total; i++) {
+                    const dot = document.createElement('button');
+                    dot.type = 'button';
+                    dot.className = 'qai-slider-dot';
+                    dot.setAttribute('aria-label', 'Ir a la diapositiva ' + (i + 1));
+                    dot.addEventListener('click', () => goTo(i));
+                    dotsWrap.appendChild(dot);
+                    dots.push(dot);
+                }
+            }
+
+            function render() {
+                track.style.transform = 'translateX(-' + (index * 100) + '%)';
+                if (counter) {
+                    counter.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(total).padStart(2, '0');
+                }
+                dots.forEach((d, i) => {
+                    d.classList.toggle(activeDotClass, i === index);
+                });
+            }
+
+            function goTo(nextIdx) {
+                index = (nextIdx + total) % total;
+                render();
+                restartAuto();
+            }
+
+            function startAuto() {
+                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+                clearInterval(timer);
+                timer = setInterval(() => {
+                    index = (index + 1) % total;
+                    render();
+                }, 6500);
+            }
+            function stopAuto() { clearInterval(timer); }
+            function restartAuto() { stopAuto(); startAuto(); }
+
+            if (prevBtn) prevBtn.addEventListener('click', () => goTo(index - 1));
+            if (nextBtn) nextBtn.addEventListener('click', () => goTo(index + 1));
+
+            root.addEventListener('mouseenter', stopAuto);
+            root.addEventListener('mouseleave', startAuto);
+            root.addEventListener('focusin', stopAuto);
+            root.addEventListener('focusout', startAuto);
+
+            root.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowLeft') goTo(index - 1);
+                if (e.key === 'ArrowRight') goTo(index + 1);
+            });
+
+            root.addEventListener('touchstart', (e) => {
+                startX = e.changedTouches[0].clientX;
+                stopAuto();
+            }, { passive: true });
+            root.addEventListener('touchend', (e) => {
+                const diff = startX - e.changedTouches[0].clientX;
+                if (Math.abs(diff) > 45) goTo(diff > 0 ? index + 1 : index - 1);
+                else startAuto();
+            }, { passive: true });
+
+            render();
+            startAuto();
+        }
+        initSlider('slider-1', 'active-blue');
+        initSlider('slider-2', 'active-emerald');
+
+        // Botones de capítulos del video
+        const demoVideo = document.getElementById('demo-video-player');
+        document.querySelectorAll('[data-seek]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                if (!demoVideo) return;
+                const sec = parseFloat(btn.getAttribute('data-seek')) || 0;
+                demoVideo.currentTime = sec;
+                demoVideo.play().catch(() => {});
+            });
+        });
     </script>
 
     <!-- ════════════════════════════════════════════ -->
-    <!-- CHAT WIDGET quickAI (esquina izquierda)     -->
+    <!-- CHAT WIDGET quickAI (webhook intacto)        -->
     <!-- ════════════════════════════════════════════ -->
     <style>
-    #qai-chat-widget * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
-    @keyframes qai-heartbeat { 0% { box-shadow: 0 0 0 0 rgba(0,255,159,0.5); } 30% { box-shadow: 0 0 0 10px rgba(0,255,159,0); } 50% { box-shadow: 0 0 0 0 rgba(0,255,159,0); } 100% { box-shadow: 0 0 0 0 rgba(0,255,159,0); } }
-    @keyframes qai-pulse-ring { 0% { transform: scale(1); opacity: 0.5; } 70% { transform: scale(1.15); opacity: 0; } 100% { transform: scale(1.15); opacity: 0; } }
-    #qai-chat-toggle { position: fixed; bottom: 24px; left: 24px; z-index: 9999; width: 58px; height: 58px; border-radius: 16px; border: 1px solid rgba(0,255,159,0.15); background: linear-gradient(145deg, #0a0a0d, #060608); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.4s cubic-bezier(0.16,1,0.3,1); box-shadow: 0 0 30px rgba(0,255,159,0.06), 0 4px 20px rgba(0,0,0,0.5); overflow: hidden; animation: qai-heartbeat 2s infinite; }
-    #qai-chat-toggle::before { content: ''; position: absolute; inset: 0; border-radius: 16px; background: radial-gradient(circle at 50% 50%, rgba(0,255,159,0.04), transparent 70%); }
-    #qai-chat-toggle:hover { transform: translateY(-3px) scale(1.05); border-color: rgba(0,255,159,0.35); box-shadow: 0 0 40px rgba(0,255,159,0.12), 0 8px 30px rgba(0,0,0,0.6); }
-    #qai-chat-toggle .qai-icon { width: 26px; height: 26px; transition: all 0.3s; position: relative; z-index: 2; }
-    #qai-chat-toggle .qai-icon-chat { display: block; } #qai-chat-toggle .qai-icon-close { display: none; }
-    #qai-chat-toggle.active .qai-icon-chat { display: none; } #qai-chat-toggle.active .qai-icon-close { display: block; }
-    #qai-chat-toggle .qai-pulse { position: absolute; inset: -4px; border-radius: 20px; border: 2px solid rgba(0,255,159,0.25); animation: qai-pulse-ring 2.5s ease-out infinite; }
-    #qai-chat-label { position: fixed; bottom: 32px; left: 92px; z-index: 9999; font-size: 10px; font-weight: 700; color: #00ff9f; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.5; pointer-events: none; transition: opacity 0.3s; }
-    #qai-chat-toggle:hover ~ #qai-chat-label { opacity: 1; } #qai-chat-toggle.active ~ #qai-chat-label { opacity: 0; }
-    #qai-chat-panel { position: fixed; bottom: 96px; left: 24px; z-index: 9998; width: 400px; max-width: calc(100vw - 48px); height: 560px; max-height: calc(100vh - 140px); background: #060607; border: 1px solid rgba(255,255,255,0.04); border-radius: 20px; display: flex; flex-direction: column; overflow: hidden; opacity: 0; visibility: hidden; transform: translateY(20px) scale(0.95); transition: all 0.4s cubic-bezier(0.16,1,0.3,1); box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(0,255,159,0.03); }
-    #qai-chat-panel.open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
-    #qai-chat-header { padding: 16px 20px; background: linear-gradient(180deg, #0a0a0c, #060607); border-bottom: 1px solid rgba(255,255,255,0.04); display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
-    .qai-avatar { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, rgba(0,255,159,0.1), rgba(59,130,246,0.08)); border: 1px solid rgba(0,255,159,0.12); display: flex; align-items: center; justify-content: center; position: relative; flex-shrink: 0; }
-    .qai-avatar svg { width: 20px; height: 20px; color: #00ff9f; }
-    .qai-avatar .qai-live { position: absolute; bottom: -1px; right: -1px; width: 10px; height: 10px; border-radius: 50%; background: #00ff9f; border: 2px solid #0a0a0c; box-shadow: 0 0 6px rgba(0,255,159,0.5); }
-    .qai-hdr-info h3 { font-size: 13px; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
-    .qai-hdr-info p { font-size: 10px; color: #00ff9f; font-weight: 500; letter-spacing: 0.04em; display: flex; align-items: center; gap: 5px; }
-    .qai-hdr-info .qai-blink { width: 5px; height: 5px; background: #00ff9f; border-radius: 50%; animation: qai-blink 1.5s ease-in-out infinite; }
-    @keyframes qai-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-    #qai-minimize { margin-left: auto; width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; flex-shrink: 0; }
-    #qai-minimize:hover { background: rgba(255,255,255,0.06); } #qai-minimize svg { width: 14px; height: 14px; color: rgba(255,255,255,0.3); }
-    #qai-chat-messages { flex: 1; overflow-y: auto; padding: 18px; display: flex; flex-direction: column; gap: 12px; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.05) transparent; }
-    #qai-chat-messages::-webkit-scrollbar { width: 3px; } #qai-chat-messages::-webkit-scrollbar-track { background: transparent; } #qai-chat-messages::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.05); border-radius: 3px; }
-    .qai-msg { max-width: 85%; animation: qai-msg-in 0.3s cubic-bezier(0.16,1,0.3,1); }
-    @keyframes qai-msg-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-    .qai-msg-bot { align-self: flex-start; } .qai-msg-user { align-self: flex-end; }
-    .qai-msg-bubble { padding: 11px 15px; border-radius: 14px; font-size: 13px; line-height: 1.65; letter-spacing: -0.01em; }
-    .qai-msg-bot .qai-msg-bubble { background: #0c0c0f; border: 1px solid rgba(255,255,255,0.04); color: #c8c8d0; border-bottom-left-radius: 4px; }
-    .qai-msg-bot .qai-msg-bubble a { color: #00ff9f; text-decoration: none; font-weight: 600; border-bottom: 1px solid rgba(0,255,159,0.3); transition: border-color 0.2s; }
-    .qai-msg-bot .qai-msg-bubble a:hover { border-color: #00ff9f; }
-    .qai-msg-user .qai-msg-bubble { background: linear-gradient(135deg, rgba(0,255,159,0.1), rgba(59,130,246,0.06)); border: 1px solid rgba(0,255,159,0.1); color: #e0e0e8; border-bottom-right-radius: 4px; }
-    .qai-msg-time { font-size: 9px; color: rgba(255,255,255,0.15); margin-top: 3px; padding: 0 4px; }
-    .qai-msg-bot .qai-msg-time { text-align: left; } .qai-msg-user .qai-msg-time { text-align: right; }
-    .qai-typing { display: flex; gap: 4px; padding: 12px 16px; align-items: center; }
-    .qai-typing-dot { width: 5px; height: 5px; border-radius: 50%; background: #00ff9f; opacity: 0.3; animation: qai-tp 1.2s ease-in-out infinite; }
-    .qai-typing-dot:nth-child(2) { animation-delay: 0.15s; } .qai-typing-dot:nth-child(3) { animation-delay: 0.3s; }
-    @keyframes qai-tp { 0%, 60%, 100% { opacity: 0.15; transform: scale(0.8); } 30% { opacity: 0.7; transform: scale(1.1); } }
-    .qai-quick-actions { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 18px 10px; flex-shrink: 0; }
-    .qai-qbtn { padding: 7px 13px; border-radius: 20px; border: 1px solid rgba(0,255,159,0.08); background: rgba(0,255,159,0.03); color: rgba(0,255,159,0.85); font-size: 11px; font-weight: 600; cursor: pointer; transition: all 0.2s; letter-spacing: 0.01em; }
-    .qai-qbtn:hover { background: rgba(0,255,159,0.08); border-color: rgba(0,255,159,0.2); transform: translateY(-1px); color: #00ff9f; }
-    #qai-chat-input-wrap { padding: 12px 14px; border-top: 1px solid rgba(255,255,255,0.04); background: #080809; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
-    #qai-chat-input { flex: 1; background: #0c0c0f; border: 1px solid rgba(255,255,255,0.04); border-radius: 12px; padding: 11px 14px; color: #e0e0e8; font-size: 13px; font-family: 'Inter', sans-serif; outline: none; transition: border-color 0.3s; letter-spacing: -0.01em; }
-    #qai-chat-input::placeholder { color: rgba(255,255,255,0.15); } #qai-chat-input:focus { border-color: rgba(0,255,159,0.18); }
-    #qai-chat-send { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, #00ff9f, #00cc7f); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s; flex-shrink: 0; }
-    #qai-chat-send:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(0,255,159,0.25); } #qai-chat-send:active { transform: scale(0.95); }
-    #qai-chat-send svg { width: 16px; height: 16px; color: #020202; }
-    .qai-powered { padding: 6px; text-align: center; font-size: 8px; color: rgba(255,255,255,0.08); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; background: #060607; }
-    @media (max-width: 480px) {
-  #qai-chat-panel {
-    bottom: 0; left: 0; right: 0; width: 100vw;
-    max-width: 100vw; height: 85vh;
-    max-height: 85vh; border-radius: 16px 16px 0 0;
-  }
-  #qai-chat-panel.open ~ #qai-chat-toggle { display: none; }
-  #qai-chat-panel.open ~ #qai-chat-label { display: none; }
-  #qai-chat-toggle { bottom: 16px; left: 16px; width: 50px; height: 50px; }
-  #qai-chat-label { display: none; }
-  #qai-chat-input-wrap { padding: 10px 12px 24px 12px; }
-  .qai-quick-actions { padding: 0 12px 8px; }
-}
+        #qai-chat-widget * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
+        @keyframes qai-heartbeat { 0% { box-shadow: 0 0 0 0 rgba(0,255,159,0.5); } 30% { box-shadow: 0 0 0 10px rgba(0,255,159,0); } 50% { box-shadow: 0 0 0 0 rgba(0,255,159,0); } 100% { box-shadow: 0 0 0 0 rgba(0,255,159,0); } }
+        @keyframes qai-pulse-ring { 0% { transform: scale(1); opacity: 0.5; } 70% { transform: scale(1.15); opacity: 0; } 100% { transform: scale(1.15); opacity: 0; } }
+        #qai-chat-toggle { position: fixed; bottom: 24px; left: 24px; z-index: 9999; width: 58px; height: 58px; border-radius: 16px; border: 1px solid rgba(0,255,159,0.18); background: linear-gradient(145deg, #0a0a0d, #060608); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.4s cubic-bezier(0.16,1,0.3,1); box-shadow: 0 0 30px rgba(0,255,159,0.06), 0 4px 20px rgba(0,0,0,0.5); overflow: hidden; animation: qai-heartbeat 2s infinite; }
+        #qai-chat-toggle:hover { transform: translateY(-3px) scale(1.05); border-color: rgba(0,255,159,0.35); box-shadow: 0 0 40px rgba(0,255,159,0.12), 0 8px 30px rgba(0,0,0,0.6); }
+        #qai-chat-toggle .qai-icon { width: 26px; height: 26px; transition: all 0.3s; position: relative; z-index: 2; }
+        #qai-chat-toggle .qai-icon-chat { display: block; } #qai-chat-toggle .qai-icon-close { display: none; }
+        #qai-chat-toggle.active .qai-icon-chat { display: none; } #qai-chat-toggle.active .qai-icon-close { display: block; }
+        #qai-chat-toggle .qai-pulse { position: absolute; inset: -4px; border-radius: 20px; border: 2px solid rgba(0,255,159,0.25); animation: qai-pulse-ring 2.5s ease-out infinite; }
+        #qai-chat-label { position: fixed; bottom: 32px; left: 92px; z-index: 9999; font-size: 10px; font-weight: 700; color: #00ff9f; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.55; pointer-events: none; transition: opacity 0.3s; }
+        #qai-chat-toggle:hover ~ #qai-chat-label { opacity: 1; } #qai-chat-toggle.active ~ #qai-chat-label { opacity: 0; }
+        #qai-chat-panel { position: fixed; bottom: 96px; left: 24px; z-index: 9998; width: 400px; max-width: calc(100vw - 48px); height: 560px; max-height: calc(100vh - 140px); background: #060607; border: 1px solid rgba(255,255,255,0.06); border-radius: 20px; display: flex; flex-direction: column; overflow: hidden; opacity: 0; visibility: hidden; transform: translateY(20px) scale(0.95); transition: all 0.4s cubic-bezier(0.16,1,0.3,1); box-shadow: 0 25px 60px rgba(0,0,0,0.7), 0 0 40px rgba(0,255,159,0.04); }
+        #qai-chat-panel.open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+        #qai-chat-header { padding: 16px 20px; background: linear-gradient(180deg, #0a0a0c, #060607); border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+        .qai-avatar { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, rgba(0,255,159,0.1), rgba(59,130,246,0.08)); border: 1px solid rgba(0,255,159,0.15); display: flex; align-items: center; justify-content: center; position: relative; flex-shrink: 0; }
+        .qai-avatar svg { width: 20px; height: 20px; color: #00ff9f; }
+        .qai-avatar .qai-live { position: absolute; bottom: -1px; right: -1px; width: 10px; height: 10px; border-radius: 50%; background: #00ff9f; border: 2px solid #0a0a0c; box-shadow: 0 0 6px rgba(0,255,159,0.5); }
+        .qai-hdr-info h3 { font-size: 13px; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
+        .qai-hdr-info p { font-size: 10px; color: #00ff9f; font-weight: 500; letter-spacing: 0.04em; display: flex; align-items: center; gap: 5px; }
+        .qai-hdr-info .qai-blink { width: 5px; height: 5px; background: #00ff9f; border-radius: 50%; animation: qai-blink 1.5s ease-in-out infinite; }
+        @keyframes qai-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+        #qai-minimize { margin-left: auto; width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.06); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; flex-shrink: 0; }
+        #qai-minimize:hover { background: rgba(255,255,255,0.08); } #qai-minimize svg { width: 14px; height: 14px; color: rgba(255,255,255,0.4); }
+        #qai-chat-messages { flex: 1; overflow-y: auto; padding: 18px; display: flex; flex-direction: column; gap: 12px; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.08) transparent; }
+        .qai-msg { max-width: 85%; animation: qai-msg-in 0.3s cubic-bezier(0.16,1,0.3,1); }
+        @keyframes qai-msg-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+        .qai-msg-bot { align-self: flex-start; } .qai-msg-user { align-self: flex-end; }
+        .qai-msg-bubble { padding: 11px 15px; border-radius: 14px; font-size: 13px; line-height: 1.65; letter-spacing: -0.01em; }
+        .qai-msg-bot .qai-msg-bubble { background: #0c0c0f; border: 1px solid rgba(255,255,255,0.05); color: #c8c8d0; border-bottom-left-radius: 4px; }
+        .qai-msg-bot .qai-msg-bubble a { color: #00ff9f; text-decoration: none; font-weight: 600; border-bottom: 1px solid rgba(0,255,159,0.3); }
+        .qai-msg-user .qai-msg-bubble { background: linear-gradient(135deg, rgba(0,255,159,0.1), rgba(59,130,246,0.06)); border: 1px solid rgba(0,255,159,0.12); color: #e0e0e8; border-bottom-right-radius: 4px; }
+        .qai-msg-time { font-size: 9px; color: rgba(255,255,255,0.2); margin-top: 3px; padding: 0 4px; }
+        .qai-msg-bot .qai-msg-time { text-align: left; } .qai-msg-user .qai-msg-time { text-align: right; }
+        .qai-typing { display: flex; gap: 4px; padding: 12px 16px; align-items: center; }
+        .qai-typing-dot { width: 5px; height: 5px; border-radius: 50%; background: #00ff9f; opacity: 0.3; animation: qai-tp 1.2s ease-in-out infinite; }
+        .qai-typing-dot:nth-child(2) { animation-delay: 0.15s; } .qai-typing-dot:nth-child(3) { animation-delay: 0.3s; }
+        @keyframes qai-tp { 0%, 60%, 100% { opacity: 0.15; transform: scale(0.8); } 30% { opacity: 0.7; transform: scale(1.1); } }
+        .qai-quick-actions { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 18px 10px; flex-shrink: 0; }
+        .qai-qbtn { padding: 7px 13px; border-radius: 20px; border: 1px solid rgba(0,255,159,0.12); background: rgba(0,255,159,0.04); color: rgba(0,255,159,0.9); font-size: 11px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+        .qai-qbtn:hover { background: rgba(0,255,159,0.1); border-color: rgba(0,255,159,0.25); transform: translateY(-1px); color: #00ff9f; }
+        #qai-chat-input-wrap { padding: 12px 14px; border-top: 1px solid rgba(255,255,255,0.05); background: #080809; display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+        #qai-chat-input { flex: 1; background: #0c0c0f; border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 11px 14px; color: #e0e0e8; font-size: 13px; outline: none; transition: border-color 0.3s; }
+        #qai-chat-input::placeholder { color: rgba(255,255,255,0.22); } #qai-chat-input:focus { border-color: rgba(0,255,159,0.25); }
+        #qai-chat-send { width: 40px; height: 40px; border-radius: 12px; background: linear-gradient(135deg, #00ff9f, #00cc7f); border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s; flex-shrink: 0; }
+        #qai-chat-send:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(0,255,159,0.25); }
+        #qai-chat-send svg { width: 16px; height: 16px; color: #020202; }
+        .qai-powered { padding: 6px; text-align: center; font-size: 8px; color: rgba(255,255,255,0.12); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 600; background: #060607; }
+        @media (max-width: 480px) {
+            #qai-chat-panel { bottom: 0; left: 0; right: 0; width: 100vw; max-width: 100vw; height: 85vh; max-height: 85vh; border-radius: 16px 16px 0 0; }
+            #qai-chat-panel.open ~ #qai-chat-toggle, #qai-chat-panel.open ~ #qai-chat-label, #qai-chat-label { display: none; }
+            #qai-chat-toggle { bottom: 16px; left: 16px; width: 50px; height: 50px; }
+            #qai-chat-input-wrap { padding: 10px 12px 24px 12px; }
+            .qai-quick-actions { padding: 0 12px 8px; }
+        }
     </style>
 
     <div id="qai-chat-widget">
-      <button id="qai-chat-toggle" aria-label="Abrir chat con IA">
-        <div class="qai-pulse"></div><div class="qai-status"></div>
-        <svg class="qai-icon qai-icon-chat" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="color:#00ff9f"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
-        <svg class="qai-icon qai-icon-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="color:#00ff9f"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
-      </button>
-      <span id="qai-chat-label">AgenteAI</span>
-      <div id="qai-chat-panel">
-        <div id="qai-chat-header">
-          <div class="qai-avatar"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg><div class="qai-live"></div></div>
-          <div class="qai-hdr-info"><h3>quickAI Agent</h3><p><span class="qai-blink"></span> En línea</p></div>
-          <button id="qai-minimize" title="Minimizar"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+        <button id="qai-chat-toggle" aria-label="Abrir chat con IA">
+            <div class="qai-pulse"></div>
+            <svg class="qai-icon qai-icon-chat" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="color:#00ff9f"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" /></svg>
+            <svg class="qai-icon qai-icon-close" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="color:#00ff9f"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+        <span id="qai-chat-label">AgenteAI</span>
+        <div id="qai-chat-panel">
+            <div id="qai-chat-header">
+                <div class="qai-avatar">
+                    <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" /></svg>
+                    <div class="qai-live"></div>
+                </div>
+                <div class="qai-hdr-info">
+                    <h3>quickAI Local Agent</h3>
+                    <p><span class="qai-blink"></span> En línea</p>
+                </div>
+                <button id="qai-minimize" title="Minimizar"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg></button>
+            </div>
+            <div id="qai-chat-messages">
+                <div class="qai-msg qai-msg-bot"><div class="qai-msg-bubble">¡Hola! Soy el asistente de <strong style="color:#00ff9f">quickAI Consultoría AI Local</strong>. Puedo explicarte cómo instalamos servidores de IA en tu negocio conectados a tu base de datos en la nube o agendar tu auditoría gratuita. ¿En qué te ayudo?</div></div>
+            </div>
+            <div class="qai-quick-actions" id="qai-quick-actions">
+                <button class="qai-qbtn" data-msg="Quiero agendar una auditoría de AI Local">📅 Agendar auditoría</button>
+                <button class="qai-qbtn" data-msg="¿Cómo funciona el servidor de IA local con nube?">🖥️ AI Local + Nube</button>
+                <button class="qai-qbtn" data-msg="¿Cuánto cuesta instalar un servidor local?">💰 Precios</button>
+                <button class="qai-qbtn" data-msg="Necesito soporte técnico">🛠️ Soporte</button>
+            </div>
+            <div id="qai-chat-input-wrap">
+                <input type="text" id="qai-chat-input" placeholder="Escribe tu mensaje..." autocomplete="off" />
+                <button id="qai-chat-send" aria-label="Enviar mensaje"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" /></svg></button>
+            </div>
+            <div class="qai-powered">Powered by quickAI.io</div>
         </div>
-        <div id="qai-chat-messages">
-          <div class="qai-msg qai-msg-bot"><div class="qai-msg-bubble">¡Hola! Soy el asistente de <strong style="color:#00ff9f">quickAI</strong>. Puedo ayudarte con información sobre nuestros servicios, agendar una auditoría, o resolver cualquier duda. ¿En qué te puedo ayudar?</div></div>
-        </div>
-        <div class="qai-quick-actions" id="qai-quick-actions">
-          <button class="qai-qbtn" data-msg="Quiero agendar una auditoría gratuita">📅 Agendar auditoría</button>
-          <button class="qai-qbtn" data-msg="¿Qué servicios ofrecen?">⚡ Servicios</button>
-          <button class="qai-qbtn" data-msg="¿Cuánto cuesta?">💰 Precios</button>
-          <button class="qai-qbtn" data-msg="Necesito soporte técnico">🛠️ Soporte</button>
-        </div>
-        <div id="qai-chat-input-wrap">
-          <input type="text" id="qai-chat-input" placeholder="Escribe tu mensaje..." autocomplete="off" />
-          <button id="qai-chat-send"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" /></svg></button>
-        </div>
-        <div class="qai-powered">Powered by quickAI.io</div>
-      </div>
     </div>
 
     <script>
     (function(){
-      var WEBHOOK_URL='https://panel1.quickai.agency/webhook/webchat';
-      var sessionId='qai_'+Math.random().toString(36).substring(2,10)+'_'+Date.now();
-      var toggle=document.getElementById('qai-chat-toggle'),panel=document.getElementById('qai-chat-panel'),messages=document.getElementById('qai-chat-messages'),input=document.getElementById('qai-chat-input'),sendBtn=document.getElementById('qai-chat-send'),quickActions=document.getElementById('qai-quick-actions'),minimize=document.getElementById('qai-minimize');
-      toggle.addEventListener('click',function(){
-  panel.classList.toggle('open');
-  toggle.classList.toggle('active');
-  if(panel.classList.contains('open')){
-    input.focus();
-    toggle.style.display='none';
-  }
-});
-      minimize.addEventListener('click',function(){
-  panel.classList.remove('open');
-  toggle.classList.remove('active');
-  toggle.style.display='flex';
-});
-      function sendMessage(text){if(!text.trim())return;if(quickActions)quickActions.style.display='none';addMessage(text,'user');input.value='';showTyping();fetchResponse(text);}
-      function addMessage(text,sender){var t=new Date();var time=t.getHours().toString().padStart(2,'0')+':'+t.getMinutes().toString().padStart(2,'0');var div=document.createElement('div');div.className='qai-msg qai-msg-'+sender;if(sender==='user'){div.innerHTML='<div class="qai-msg-bubble">'+escapeHtml(text)+'</div><div class="qai-msg-time">'+time+'</div>';}else{div.innerHTML='<div class="qai-msg-bubble">'+formatBotText(text)+'</div><div class="qai-msg-time">'+time+'</div>';}messages.appendChild(div);messages.scrollTop=messages.scrollHeight;}
-      function formatBotText(text){var safe=escapeHtml(text);safe=safe.replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');safe=safe.replace(/\n/g,'<br>');return safe;}
-      function showTyping(){var d=document.createElement('div');d.className='qai-msg qai-msg-bot';d.id='qai-typing';d.innerHTML='<div class="qai-msg-bubble"><div class="qai-typing"><div class="qai-typing-dot"></div><div class="qai-typing-dot"></div><div class="qai-typing-dot"></div></div></div>';messages.appendChild(d);messages.scrollTop=messages.scrollHeight;}
-      function hideTyping(){var t=document.getElementById('qai-typing');if(t)t.remove();}
-      async function fetchResponse(text){try{var res=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text,sessionId:sessionId,timestamp:new Date().toISOString(),source:'web_chat',page:window.location.pathname})});hideTyping();if(res.ok){var data=await res.json();var reply=data.output||data.response||data.text||data.message||'Recibido, un momento.';addMessage(reply,'bot');}else{addMessage('Disculpa, hubo un error. Contáctanos por WhatsApp: https://wa.me/34677304620','bot');}}catch(err){hideTyping();console.error('quickAI chat error:',err);addMessage('Error de conexión. Contáctanos por WhatsApp: https://wa.me/34677304620','bot');}}
-      sendBtn.addEventListener('click',function(){sendMessage(input.value);});
-      input.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendMessage(input.value);}});
-      document.querySelectorAll('.qai-qbtn').forEach(function(btn){btn.addEventListener('click',function(){var msg=btn.getAttribute('data-msg');if(msg)sendMessage(msg);});});
-      function escapeHtml(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
+        var WEBHOOK_URL='https://panel1.quickai.agency/webhook/webchat';
+        var sessionId='qai_'+Math.random().toString(36).substring(2,10)+'_'+Date.now();
+        var toggle=document.getElementById('qai-chat-toggle'),panel=document.getElementById('qai-chat-panel'),messages=document.getElementById('qai-chat-messages'),input=document.getElementById('qai-chat-input'),sendBtn=document.getElementById('qai-chat-send'),quickActions=document.getElementById('qai-quick-actions'),minimize=document.getElementById('qai-minimize');
+        toggle.addEventListener('click',function(){
+            panel.classList.toggle('open');
+            toggle.classList.toggle('active');
+            if(panel.classList.contains('open')){ input.focus(); toggle.style.display='none'; }
+        });
+        minimize.addEventListener('click',function(){
+            panel.classList.remove('open');
+            toggle.classList.remove('active');
+            toggle.style.display='flex';
+        });
+        function sendMessage(text){if(!text.trim())return;if(quickActions)quickActions.style.display='none';addMessage(text,'user');input.value='';showTyping();fetchResponse(text);}
+        function addMessage(text,sender){var t=new Date();var time=t.getHours().toString().padStart(2,'0')+':'+t.getMinutes().toString().padStart(2,'0');var div=document.createElement('div');div.className='qai-msg qai-msg-'+sender;if(sender==='user'){div.innerHTML='<div class="qai-msg-bubble">'+escapeHtml(text)+'</div><div class="qai-msg-time">'+time+'</div>';}else{div.innerHTML='<div class="qai-msg-bubble">'+formatBotText(text)+'</div><div class="qai-msg-time">'+time+'</div>';}messages.appendChild(div);messages.scrollTop=messages.scrollHeight;}
+        function formatBotText(text){var safe=escapeHtml(text);safe=safe.replace(/(https?:\/\/[^\s<]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');safe=safe.replace(/\n/g,'<br>');return safe;}
+        function showTyping(){var d=document.createElement('div');d.className='qai-msg qai-msg-bot';d.id='qai-typing';d.innerHTML='<div class="qai-msg-bubble"><div class="qai-typing"><div class="qai-typing-dot"></div><div class="qai-typing-dot"></div><div class="qai-typing-dot"></div></div></div>';messages.appendChild(d);messages.scrollTop=messages.scrollHeight;}
+        function hideTyping(){var t=document.getElementById('qai-typing');if(t)t.remove();}
+        async function fetchResponse(text){try{var res=await fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text,sessionId:sessionId,timestamp:new Date().toISOString(),source:'web_chat',page:window.location.pathname})});hideTyping();if(res.ok){var data=await res.json();var reply=data.output||data.response||data.text||data.message||'Recibido, un momento.';addMessage(reply,'bot');}else{addMessage('Disculpa, hubo un error. Contáctanos por WhatsApp: https://wa.me/34677304620','bot');}}catch(err){hideTyping();console.error('quickAI chat error:',err);addMessage('Error de conexión. Contáctanos por WhatsApp: https://wa.me/34677304620','bot');}}
+        sendBtn.addEventListener('click',function(){sendMessage(input.value);});
+        input.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendMessage(input.value);}});
+        document.querySelectorAll('.qai-qbtn').forEach(function(btn){btn.addEventListener('click',function(){var msg=btn.getAttribute('data-msg');if(msg)sendMessage(msg);});});
+        function escapeHtml(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
     })();
     </script>
 
